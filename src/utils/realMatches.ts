@@ -103,6 +103,19 @@ interface RawDraftMatch {
   games: VerifiedGameRecord[];
 }
 
+export interface RawSwissMatch {
+  id: string;
+  round: string;
+  date: string;
+  format: string;
+  vod: string;
+  teamA: { code: string; name: string; score: number };
+  teamB: { code: string; name: string; score: number };
+  games: VerifiedGameRecord[];
+}
+
+export const AIC_2026_SWISS_MATCHES: RawSwissMatch[] = realSwissRaw as RawSwissMatch[];
+
 const realDraftsMap = realDraftsRaw as Record<string, Record<string, RawDraftMatch>>;
 
 export function findRealBracketMatch(
@@ -112,22 +125,41 @@ export function findRealBracketMatch(
   scoreA: number | string,
   scoreB: number | string,
 ): VerifiedGameRecord[] | null {
-  const bucket = realDraftsMap[bracketId];
-  if (!bucket) return null;
   const sA = Number(scoreA);
   const sB = Number(scoreB);
-  const exact1 = bucket[`${codeA}-${codeB}-${sA}-${sB}`];
-  if (exact1) return exact1.games;
-  const exact2 = bucket[`${codeB}-${codeA}-${sB}-${sA}`];
-  if (exact2) return exact2.games;
+  const bucket = realDraftsMap[bracketId];
 
-  // Fallback: match by team pair inside same bracket
-  for (const m of Object.values(bucket)) {
-    const same =
-      (m.teamA === codeA && m.teamB === codeB && m.scoreA === sA && m.scoreB === sB) ||
-      (m.teamA === codeB && m.teamB === codeA && m.scoreA === sB && m.scoreB === sA);
-    if (same) return m.games;
+  if (bucket) {
+    const exact1 = bucket[`${codeA}-${codeB}-${sA}-${sB}`];
+    if (exact1) return exact1.games;
+    const exact2 = bucket[`${codeB}-${codeA}-${sB}-${sA}`];
+    if (exact2) return exact2.games;
+
+    // Fallback: match by team pair inside same bracket
+    for (const m of Object.values(bucket)) {
+      const same =
+        (m.teamA === codeA && m.teamB === codeB && m.scoreA === sA && m.scoreB === sB) ||
+        (m.teamA === codeB && m.teamB === codeA && m.scoreA === sB && m.scoreB === sA);
+      if (same) return m.games;
+    }
   }
+
+  // Also check AIC 2026 Swiss Stage real matches when clicking from Swiss tree
+  if (bracketId === 'aic-2026') {
+    for (const sm of AIC_2026_SWISS_MATCHES) {
+      const same =
+        (sm.teamA.code === codeA &&
+          sm.teamB.code === codeB &&
+          sm.teamA.score === sA &&
+          sm.teamB.score === sB) ||
+        (sm.teamA.code === codeB &&
+          sm.teamB.code === codeA &&
+          sm.teamA.score === sB &&
+          sm.teamB.score === sA);
+      if (same) return sm.games;
+    }
+  }
+
   return null;
 }
 

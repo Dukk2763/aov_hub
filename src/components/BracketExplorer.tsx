@@ -1,14 +1,12 @@
-import { Fragment, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import {
   Award,
   Calendar,
-  CheckCircle2,
   GitBranch,
   History,
   Layers,
   MapPin,
   Trophy,
-  XCircle,
 } from 'lucide-react';
 import {
   HISTORICAL_ARCHIVE,
@@ -19,6 +17,8 @@ import {
 import { STAGE_ONE_BY_BRACKET } from '../data/stageOne';
 import { BracketMatchModal } from './BracketMatchModal';
 import { LeagueLogo } from './LeagueLogo';
+import { PlayoffsBroadcastBracket } from './PlayoffsBroadcastBracket';
+import { SwissBroadcastTree } from './SwissBroadcastTree';
 import { TeamLogo } from './TeamLogo';
 
 const LEAGUES: { key: BracketLeague; label: string; sub: string }[] = [
@@ -30,99 +30,6 @@ const LEAGUES: { key: BracketLeague; label: string; sub: string }[] = [
   { key: 'GCS', label: 'GCS', sub: 'Đài Bắc TH (2017–2026)' },
   { key: 'ASL', label: 'ASL', sub: 'Indonesia (2018–2026)' },
 ];
-
-function BracketConnector({
-  fromCount,
-  toCount,
-  accent = 'rgba(217, 164, 65, 0.55)',
-}: {
-  fromCount: number;
-  toCount: number;
-  accent?: string;
-}) {
-  // Draw crisp orthogonal elbow connectors between adjacent rounds
-  const paths: string[] = [];
-
-  if (fromCount === toCount * 2) {
-    for (let i = 0; i < toCount; i++) {
-      const y1 = ((2 * i + 0.5) / fromCount) * 100;
-      const y2 = ((2 * i + 1.5) / fromCount) * 100;
-      const ym = ((i + 0.5) / toCount) * 100;
-      paths.push(`M 0 ${y1} H 20 V ${y2} H 0`);
-      paths.push(`M 20 ${ym} H 40`);
-    }
-  } else if (fromCount === toCount) {
-    for (let i = 0; i < toCount; i++) {
-      const y = ((i + 0.5) / toCount) * 100;
-      paths.push(`M 0 ${y} H 40`);
-    }
-  } else {
-    for (let i = 0; i < fromCount; i++) {
-      const y1 = ((i + 0.5) / fromCount) * 100;
-      const targetIdx = Math.min(toCount - 1, Math.floor((i * toCount) / fromCount));
-      const y2 = ((targetIdx + 0.5) / toCount) * 100;
-      paths.push(`M 0 ${y1} H 20 V ${y2} H 40`);
-    }
-  }
-
-  return (
-    <div className="bk-connector" aria-hidden="true">
-      <svg viewBox="0 0 40 100" preserveAspectRatio="none" className="bk-connector-svg">
-        {paths.map((d, idx) => (
-          <path
-            key={idx}
-            d={d}
-            fill="none"
-            stroke={accent}
-            strokeWidth="2"
-            vectorEffect="non-scaling-stroke"
-          />
-        ))}
-      </svg>
-    </div>
-  );
-}
-
-function BracketMatchBox({
-  match,
-  highlightFinal,
-  onClick,
-}: {
-  match: BracketMatchNode;
-  highlightFinal?: boolean;
-  onClick: () => void;
-}) {
-  const numA = typeof match.teamA.score === 'number' ? match.teamA.score : -1;
-  const numB = typeof match.teamB.score === 'number' ? match.teamB.score : -1;
-  const aWon = !match.upcoming && numA > numB;
-  const bWon = !match.upcoming && numB > numA;
-
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={`bk-match clickable ${highlightFinal ? 'final' : ''} ${match.upcoming ? 'upcoming' : ''}`}
-      title="Nhấn để xem Ban/Pick từng ván & đội hình 2 đội"
-    >
-      {match.label && <div className="bk-match-label">{match.label}</div>}
-      <div className={`bk-slot ${aWon ? 'won' : ''}`}>
-        <div className="bk-slot-team">
-          <TeamLogo code={match.teamA.code} size={24} />
-          <span className="bk-slot-name">{match.teamA.name}</span>
-        </div>
-        <span className="bk-slot-score font-display">{match.teamA.score}</span>
-      </div>
-      <div className={`bk-slot ${bWon ? 'won' : ''}`}>
-        <div className="bk-slot-team">
-          <TeamLogo code={match.teamB.code} size={24} />
-          <span className="bk-slot-name">{match.teamB.name}</span>
-        </div>
-        <span className="bk-slot-score font-display">{match.teamB.score}</span>
-      </div>
-      <div className="bk-match-cta">Xem Ban/Pick &amp; Đội hình →</div>
-    </button>
-  );
-}
 
 export function BracketExplorer() {
   const [league, setLeague] = useState<BracketLeague>('AIC');
@@ -270,49 +177,14 @@ export function BracketExplorer() {
 
             {stageView === 'stage1' && stageOne ? (
               stageOne.type === 'swiss' ? (
-                <div className="swiss-wrap">
-                  <div className="swiss-head">
-                    <h4>{stageOne.title}</h4>
-                    <p>{stageOne.subtitle}</p>
-                  </div>
-
-                  <div className="swiss-grid">
-                    {stageOne.buckets.map((bucket) => (
-                      <div key={bucket.record} className={`swiss-bucket ${bucket.status}`}>
-                        <div className="swiss-bucket-head">
-                          <span className="font-display swiss-record">{bucket.record}</span>
-                          <span className={`swiss-status-pill ${bucket.status}`}>
-                            {bucket.status === 'qualified' ? (
-                              <>
-                                <CheckCircle2 size={12} /> Vào Playoffs
-                              </>
-                            ) : (
-                              <>
-                                <XCircle size={12} /> Bị loại
-                              </>
-                            )}
-                          </span>
-                        </div>
-                        <div className="swiss-team-list">
-                          {bucket.teams.map((t) => (
-                            <div key={`${bucket.record}-${t.code}`} className="swiss-team-row">
-                              <div className="bk-slot-team">
-                                <TeamLogo code={t.code} size={26} />
-                                <div>
-                                  <div className="swiss-team-name">{t.name}</div>
-                                  <div className="swiss-team-region">{t.region}</div>
-                                </div>
-                              </div>
-                              <span className="font-display swiss-diff">{t.gameDiff}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="swiss-note">{stageOne.roundsNote}</div>
-                </div>
+                <SwissBroadcastTree
+                  bracket={activeBracket}
+                  title={stageOne.title}
+                  subtitle={stageOne.subtitle}
+                  roundsNote={stageOne.roundsNote}
+                  buckets={stageOne.buckets}
+                  onSelectMatch={(match, roundTitle) => setInspectedMatch({ match, roundTitle })}
+                />
               ) : (
                 <div className="groups-wrap">
                   <div className="swiss-head">
@@ -358,96 +230,11 @@ export function BracketExplorer() {
                 </div>
               )
             ) : (
-              /* Visual Playoffs Bracket with SVG Connector Lines */
-              <div className="bk-scroll-area">
-                <div className="bk-section-label">
-                  {activeBracket.lowerRounds
-                    ? 'NHÁNH THẮNG (UPPER BRACKET) & CHUNG KẾT TỔNG'
-                    : 'NHÁNH ĐẤU PLAYOFFS'}
-                </div>
-                <div className="bk-tree">
-                  {activeBracket.upperRounds.map((round, rIdx) => {
-                    const nextRound = activeBracket.upperRounds[rIdx + 1];
-                    const nextCount = nextRound ? nextRound.matches.length : 1;
-                    return (
-                      <Fragment key={round.title}>
-                        <div className="bk-round">
-                          <div className="bk-round-title">{round.title}</div>
-                          <div className="bk-round-matches">
-                            {round.matches.map((m) => (
-                              <BracketMatchBox
-                                key={m.id}
-                                match={m}
-                                onClick={() => setInspectedMatch({ match: m, roundTitle: round.title })}
-                              />
-                            ))}
-                          </div>
-                        </div>
-                        <BracketConnector
-                          fromCount={round.matches.length}
-                          toCount={nextCount}
-                          accent="rgba(56, 189, 248, 0.55)"
-                        />
-                      </Fragment>
-                    );
-                  })}
-
-                  {/* Grand Final Column */}
-                  <div className="bk-round">
-                    <div className="bk-round-title final">
-                      <Trophy size={13} /> Chung Kết Tổng
-                    </div>
-                    <div className="bk-round-matches">
-                      <BracketMatchBox
-                        match={activeBracket.grandFinal}
-                        highlightFinal
-                        onClick={() =>
-                          setInspectedMatch({
-                            match: activeBracket.grandFinal,
-                            roundTitle: 'Chung Kết Tổng',
-                          })
-                        }
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                {activeBracket.lowerRounds && activeBracket.lowerRounds.length > 0 && (
-                  <>
-                    <div className="bk-section-label lower">NHÁNH THUA (LOWER BRACKET)</div>
-                    <div className="bk-tree">
-                      {activeBracket.lowerRounds.map((round, rIdx) => {
-                        const nextRound = activeBracket.lowerRounds?.[rIdx + 1];
-                        return (
-                          <Fragment key={round.title}>
-                            <div className="bk-round">
-                              <div className="bk-round-title">{round.title}</div>
-                              <div className="bk-round-matches">
-                                {round.matches.map((m) => (
-                                  <BracketMatchBox
-                                    key={m.id}
-                                    match={m}
-                                    onClick={() =>
-                                      setInspectedMatch({ match: m, roundTitle: round.title })
-                                    }
-                                  />
-                                ))}
-                              </div>
-                            </div>
-                            {nextRound && (
-                              <BracketConnector
-                                fromCount={round.matches.length}
-                                toCount={nextRound.matches.length}
-                                accent="rgba(251, 146, 60, 0.55)"
-                              />
-                            )}
-                          </Fragment>
-                        );
-                      })}
-                    </div>
-                  </>
-                )}
-              </div>
+              /* Broadcast Playoffs Stage Graphic */
+              <PlayoffsBroadcastBracket
+                bracket={activeBracket}
+                onSelectMatch={(match, roundTitle) => setInspectedMatch({ match, roundTitle })}
+              />
             )}
           </div>
         )}

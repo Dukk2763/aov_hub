@@ -12,6 +12,9 @@ export interface BracketMatchNode {
   teamB: BracketTeamSlot;
   upcoming?: boolean;
   label?: string;
+  matchCode?: string;
+  time?: string;
+  dateHeader?: string;
 }
 
 export interface BracketRound {
@@ -71,21 +74,33 @@ export const TOURNAMENT_BRACKETS: TournamentBracket[] = [
         matches: [
           {
             id: 'aic26-ubqf1',
+            matchCode: 'M1',
+            time: '13:00',
+            dateHeader: 'BO5 · 17/12',
             teamA: { code: 'ANK', name: 'ANK Gaming', score: 3 },
             teamB: { code: 'TEN', name: 'Tenacity', score: 2 },
           },
           {
             id: 'aic26-ubqf2',
+            matchCode: 'M2',
+            time: '16:00',
+            dateHeader: 'BO5 · 17/12',
             teamA: { code: 'HKA', name: 'Hong Kong Attitude', score: 0 },
             teamB: { code: 'BME', name: 'BOOM Esports', score: 3 },
           },
           {
             id: 'aic26-ubqf3',
+            matchCode: 'M3',
+            time: '13:00',
+            dateHeader: 'BO5 · 18/12',
             teamA: { code: 'FPL', name: 'FPT Polytechnic', score: 3 },
             teamB: { code: 'ONE', name: 'ONE Team', score: 0 },
           },
           {
             id: 'aic26-ubqf4',
+            matchCode: 'M4',
+            time: '16:00',
+            dateHeader: 'BO5 · 18/12',
             teamA: { code: 'BRU', name: 'Buriram United', score: 2 },
             teamB: { code: 'FS', name: 'FULL SENSE', score: 3 },
           },
@@ -96,11 +111,17 @@ export const TOURNAMENT_BRACKETS: TournamentBracket[] = [
         matches: [
           {
             id: 'aic26-ubsf1',
+            matchCode: 'M7',
+            time: '13:00',
+            dateHeader: 'BO7 · 19/12',
             teamA: { code: 'ANK', name: 'ANK Gaming', score: 4 },
             teamB: { code: 'BME', name: 'BOOM Esports', score: 1 },
           },
           {
             id: 'aic26-ubsf2',
+            matchCode: 'M8',
+            time: '17:00',
+            dateHeader: 'BO7 · 19/12',
             teamA: { code: 'FPL', name: 'FPT Polytechnic', score: 4 },
             teamB: { code: 'FS', name: 'FULL SENSE', score: 2 },
           },
@@ -112,6 +133,9 @@ export const TOURNAMENT_BRACKETS: TournamentBracket[] = [
           {
             id: 'aic26-ubf',
             upcoming: true,
+            matchCode: 'M11',
+            time: '13:00',
+            dateHeader: 'BO7 · 26/12',
             label: '26/12/2026',
             teamA: { code: 'ANK', name: 'ANK Gaming', score: '—' },
             teamB: { code: 'FPL', name: 'FPT Polytechnic', score: '—' },
@@ -125,11 +149,17 @@ export const TOURNAMENT_BRACKETS: TournamentBracket[] = [
         matches: [
           {
             id: 'aic26-lbr1-1',
+            matchCode: 'M5',
+            time: '19:30',
+            dateHeader: 'BO5 · 17/12',
             teamA: { code: 'TEN', name: 'Tenacity', score: 3 },
             teamB: { code: 'HKA', name: 'Hong Kong Attitude', score: 0 },
           },
           {
             id: 'aic26-lbr1-2',
+            matchCode: 'M6',
+            time: '19:30',
+            dateHeader: 'BO5 · 18/12',
             teamA: { code: 'ONE', name: 'ONE Team', score: 0 },
             teamB: { code: 'BRU', name: 'Buriram United', score: 3 },
           },
@@ -140,11 +170,17 @@ export const TOURNAMENT_BRACKETS: TournamentBracket[] = [
         matches: [
           {
             id: 'aic26-lbqf1',
+            matchCode: 'M10',
+            time: '17:00',
+            dateHeader: 'BO7 · 20/12',
             teamA: { code: 'FS', name: 'FULL SENSE', score: 3 },
             teamB: { code: 'TEN', name: 'Tenacity', score: 4 },
           },
           {
             id: 'aic26-lbqf2',
+            matchCode: 'M9',
+            time: '13:00',
+            dateHeader: 'BO7 · 20/12',
             teamA: { code: 'BME', name: 'BOOM Esports', score: 1 },
             teamB: { code: 'BRU', name: 'Buriram United', score: 4 },
           },
@@ -156,9 +192,27 @@ export const TOURNAMENT_BRACKETS: TournamentBracket[] = [
           {
             id: 'aic26-lbsf',
             upcoming: true,
+            matchCode: 'M12',
+            time: '17:00',
+            dateHeader: 'BO7 · 26/12',
             label: '26/12/2026',
             teamA: { code: 'TEN', name: 'Tenacity', score: '—' },
             teamB: { code: 'BRU', name: 'Buriram United', score: '—' },
+          },
+        ],
+      },
+      {
+        title: 'Chung Kết Nhánh Thua (Bo7)',
+        matches: [
+          {
+            id: 'aic26-lbf',
+            upcoming: true,
+            matchCode: 'M13',
+            time: '11:00',
+            dateHeader: 'BO7 · 27/12',
+            label: '27/12/2026',
+            teamA: { code: 'M11L', name: 'Thua M11', score: '—' },
+            teamB: { code: 'M12W', name: 'Thắng M12', score: '—' },
           },
         ],
       },
@@ -166,9 +220,12 @@ export const TOURNAMENT_BRACKETS: TournamentBracket[] = [
     grandFinal: {
       id: 'aic26-gf',
       upcoming: true,
+      matchCode: 'GF',
+      time: '18:00',
+      dateHeader: 'BO7 · 27/12',
       label: 'Chung Kết Tổng · 27/12/2026',
-      teamA: { code: 'TBD', name: 'Thắng CK Nhánh Thắng', score: '—' },
-      teamB: { code: 'TBD', name: 'Thắng CK Nhánh Thua', score: '—' },
+      teamA: { code: 'M11W', name: 'Thắng CK Nhánh Thắng', score: '—' },
+      teamB: { code: 'M13W', name: 'Thắng CK Nhánh Thua', score: '—' },
     },
   },
   {
