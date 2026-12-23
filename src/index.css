@@ -230,8 +230,6 @@ button {
 
 .app-main {
   flex: 1;
-  position: relative;
-  z-index: 1;
 }
 
 .nav-cta {
@@ -3077,6 +3075,15 @@ button {
   gap: 12px;
 }
 
+.aic-lightbox .modal-close {
+  top: 10px;
+  right: 10px;
+  background: rgba(8, 10, 15, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #f8fafc;
+  z-index: 2;
+}
+
 .aic-lightbox img {
   max-width: 100%;
   max-height: 78vh;
@@ -3855,6 +3862,28 @@ button {
   .modal-backdrop {
     padding: 10px;
     align-items: flex-end;
+  }
+
+  .modal-backdrop.lightbox-backdrop {
+    padding: 14px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .aic-lightbox {
+    max-width: 96vw;
+    max-height: 86vh;
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .aic-lightbox img {
+    max-height: 68vh;
+  }
+
+  .aic-lightbox-caption {
+    font-size: 0.82rem;
+    line-height: 1.4;
   }
 
   .modal-panel {

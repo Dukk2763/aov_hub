@@ -209,7 +209,7 @@ export function MajorHistoryGallery({ meta, chapters }: MajorHistoryGalleryProps
       {/* Fullscreen Lightbox */}
       {lightbox && (
         <div
-          className="modal-backdrop"
+          className="modal-backdrop lightbox-backdrop"
           role="dialog"
           aria-modal="true"
           onClick={() => setLightbox(null)}
