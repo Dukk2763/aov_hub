@@ -3,8 +3,8 @@ import { Award, Medal, Trophy } from 'lucide-react';
 import { HALL_OF_FAME } from '../data/tournaments';
 import { TeamLogo } from './TeamLogo';
 
-type TournamentFilter = 'ALL' | 'AIC' | 'APL' | 'AWC';
-type RegionFilter = 'ALL' | 'VN' | 'TH' | 'TW';
+type TournamentFilter = 'ALL' | 'AIC' | 'APL' | 'AWC' | 'TOG';
+type RegionFilter = 'ALL' | 'VN' | 'TH' | 'TW' | 'KR';
 
 export function HallOfFame() {
   const [tourFilter, setTourFilter] = useState<TournamentFilter>('ALL');
@@ -23,6 +23,7 @@ export function HallOfFame() {
       TH: HALL_OF_FAME.filter((x) => x.regionKey === 'TH').length,
       VN: HALL_OF_FAME.filter((x) => x.regionKey === 'VN').length,
       TW: HALL_OF_FAME.filter((x) => x.regionKey === 'TW').length,
+      KR: HALL_OF_FAME.filter((x) => x.regionKey === 'KR').length,
     };
   }, []);
 
@@ -34,10 +35,10 @@ export function HallOfFame() {
             <div className="section-kicker">
               <Trophy size={15} /> Lịch sử vinh quang
             </div>
-            <h2 className="section-title">Bảng Vàng Vô Địch Quốc Tế (2019 – 12/2026)</h2>
+            <h2 className="section-title">Bảng Vàng Vô Địch Quốc Tế (2017 – 12/2026)</h2>
             <p className="section-subtitle">
-              Thống kê các nhà vô địch AIC, APL và AWC tiêu biểu trong kỷ nguyên hiện đại, nơi ba
-              khu vực Việt Nam (AOG), Thái Lan (RPL) và Đài Bắc Trung Hoa (GCS) thay nhau thống trị.
+              Tổng hợp đầy đủ 19 kỳ giải quốc tế Liên Quân Mobile từ Throne of Glory 2017, AWC,
+              AIC đến APL 2026 — đối chiếu chính xác tỷ số Chung Kết và Finals MVP từ Liquipedia.
             </p>
           </div>
         </div>
@@ -47,11 +48,25 @@ export function HallOfFame() {
             <div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Thái Lan (RPL)</div>
               <div style={{ fontWeight: 700, fontSize: '0.96rem' }}>
-                FULL SENSE · Bacon Time · Talon · BRU
+                Bacon · Talon · BRU · FULL SENSE
               </div>
             </div>
             <div className="trophy-count" style={{ color: 'var(--th-blue)' }}>
               {counts.TH}
+            </div>
+          </div>
+
+          <div className="trophy-summary-card" style={{ borderLeft: '3px solid var(--tw-green)' }}>
+            <div>
+              <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                Đài Bắc Trung Hoa (GCS)
+              </div>
+              <div style={{ fontWeight: 700, fontSize: '0.96rem' }}>
+                SMG · JT · FW · MAD · BMG · DCG
+              </div>
+            </div>
+            <div className="trophy-count" style={{ color: 'var(--tw-green)' }}>
+              {counts.TW}
             </div>
           </div>
 
@@ -66,20 +81,6 @@ export function HallOfFame() {
               {counts.VN}
             </div>
           </div>
-
-          <div className="trophy-summary-card" style={{ borderLeft: '3px solid var(--tw-green)' }}>
-            <div>
-              <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                Đài Bắc Trung Hoa (GCS)
-              </div>
-              <div style={{ fontWeight: 700, fontSize: '0.96rem' }}>
-                DCG · Flash Wolves · BMG · MAD Team
-              </div>
-            </div>
-            <div className="trophy-count" style={{ color: 'var(--tw-green)' }}>
-              {counts.TW}
-            </div>
-          </div>
         </div>
 
         <div
@@ -92,7 +93,7 @@ export function HallOfFame() {
           }}
         >
           <div className="filter-bar">
-            {(['ALL', 'AIC', 'APL', 'AWC'] as TournamentFilter[]).map((t) => (
+            {(['ALL', 'AIC', 'APL', 'AWC', 'TOG'] as TournamentFilter[]).map((t) => (
               <button
                 key={t}
                 type="button"
@@ -111,6 +112,7 @@ export function HallOfFame() {
                 { k: 'VN', label: 'Việt Nam (AOG)' },
                 { k: 'TH', label: 'Thái Lan (RPL)' },
                 { k: 'TW', label: 'GCS' },
+                { k: 'KR', label: `Hàn Quốc (${counts.KR})` },
               ] as { k: RegionFilter; label: string }[]
             ).map((r) => (
               <button

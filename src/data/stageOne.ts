@@ -96,7 +96,7 @@ export const STAGE_ONE_BY_BRACKET: Record<string, StageOneData> = {
         status: 'eliminated',
         teams: [
           { code: 'SGP', name: 'Saigon Phantom', region: 'AOG', gameDiff: '-5' },
-          { code: 'SLX', name: 'SOLYX', region: 'ASL', gameDiff: '-6' },
+          { code: 'SLX', name: 'SOLYX', region: 'RPL', gameDiff: '-6' },
         ],
       },
     ],
@@ -156,7 +156,7 @@ export const STAGE_ONE_BY_BRACKET: Record<string, StageOneData> = {
         status: 'eliminated',
         teams: [
           { code: 'HKA', name: 'Hong Kong Attitude', region: 'GCS', gameDiff: '-6' },
-          { code: 'SLX', name: 'SOLYX', region: 'ASL', gameDiff: '-7' },
+          { code: 'SLX', name: 'SOLYX', region: 'RPL', gameDiff: '-7' },
         ],
       },
     ],

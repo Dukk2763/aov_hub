@@ -500,10 +500,10 @@ export const TEAM_ROSTERS: Record<string, TeamSeasonRoster[]> = {
     },
     {
       season: '2024 – 2025 (Vô địch APL 2024)',
-      achievement: 'Vô địch APL 2024 (FMVP: Kawhi) · Á quân AIC 2024',
+      achievement: 'Vô địch GCS Spring 2024 & APL 2024 (FMVP: Yanyan) · Á quân AIC 2024',
       players: [
-        { role: 'Caesar', ign: 'Kawhi (FMVP)' },
-        { role: 'Rừng', ign: 'Yanyan' },
+        { role: 'Caesar', ign: 'Kawhi' },
+        { role: 'Rừng', ign: 'Yanyan (FMVP)' },
         { role: 'Mid', ign: 'Neil' },
         { role: 'Xạ thủ', ign: 'Kai' },
         { role: 'Trợ thủ', ign: 'Junnn / DerN' },
@@ -526,7 +526,7 @@ export const TEAM_ROSTERS: Record<string, TeamSeasonRoster[]> = {
   JT: [
     {
       season: '2018 (Vô địch AIC)',
-      achievement: 'Vô địch GCS Spring & Summer 2018 · Vô địch AIC 2018 (4–0 FL)',
+      achievement: 'Vô địch GCS Spring 2018 & AIC 2018 (4–0 FL) · Á quân GCS Summer 2018',
       players: [
         { role: 'Caesar', ign: 'Yuzon' },
         { role: 'Rừng', ign: 'Neil (FMVP)' },
@@ -549,10 +549,63 @@ export const TEAM_ROSTERS: Record<string, TeamSeasonRoster[]> = {
       ],
     },
   ],
+  GTV: [
+    {
+      season: '2017 (Á quân AIC 2017 & Vô địch ĐTDV Đông 2017)',
+      achievement: 'Vô địch ĐTDV Mùa Đông 2017 (4–3 ProArmy) · Á quân AIC 2017 tại Seoul',
+      players: [
+        { role: 'Caesar', ign: 'PS Man (Đội trưởng)' },
+        { role: 'Rừng', ign: 'Bé Chanh' },
+        { role: 'Mid', ign: 'XB' },
+        { role: 'Xạ thủ', ign: 'Henry / Matoong' },
+        { role: 'Trợ thủ', ign: 'ProE' },
+      ],
+    },
+  ],
+  AHQ: [
+    {
+      season: '2018 (Vô địch AWC 2018 & GCS Summer 2018)',
+      achievement: 'Vô địch AWC 2018 tại Los Angeles (MVP: Rush) · Vô địch GCS Summer 2018 (FMVP: HAK)',
+      coach: 'Rainer',
+      players: [
+        { role: 'Caesar', ign: 'Sun' },
+        { role: 'Rừng', ign: 'Rush (MVP AWC 2018)' },
+        { role: 'Mid', ign: 'HAK (FMVP GCS Summer 2018)' },
+        { role: 'Xạ thủ', ign: 'Chaser' },
+        { role: 'Trợ thủ', ign: 'JJak' },
+      ],
+    },
+  ],
+  BRO: [
+    {
+      season: '2022 – 2023 (2 lần liên tiếp vô địch GCS)',
+      achievement: 'Vô địch GCS Summer 2022 (FMVP: Xin) & GCS Spring 2023 (FMVP: TLin)',
+      players: [
+        { role: 'Caesar', ign: 'Pika' },
+        { role: 'Rừng', ign: 'TLin (FMVP Spring 2023)' },
+        { role: 'Mid', ign: 'Xin (FMVP Summer 2022)' },
+        { role: 'Xạ thủ', ign: 'Zirui' },
+        { role: 'Trợ thủ', ign: 'T1' },
+      ],
+    },
+  ],
+  EVOS: [
+    {
+      season: '2018 – 2020 (4 lần vô địch ASL liên tiếp)',
+      achievement: 'Vô địch ASL Season 1, 2, 3, 4 · Đại diện Indonesia tại AWC 2018 & AIC 2019',
+      players: [
+        { role: 'Caesar', ign: 'WyvorZ' },
+        { role: 'Rừng', ign: 'Wiraww' },
+        { role: 'Mid', ign: 'Ahmad' },
+        { role: 'Xạ thủ', ign: 'Hanss' },
+        { role: 'Trợ thủ', ign: 'Carraway' },
+      ],
+    },
+  ],
   KG: [
     {
-      season: '2024 – 2026',
-      achievement: 'Thống trị ASL Indonesia nhiều mùa liên tiếp',
+      season: '2023 – 2025',
+      achievement: 'Vô địch ASL Spring 2023 & Spring 2024 · Đại diện Indonesia tại APL & AIC',
       players: [
         { role: 'Caesar', ign: 'Hanss' },
         { role: 'Rừng', ign: 'Wiraww' },

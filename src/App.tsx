@@ -43,7 +43,7 @@ const HOME_PORTALS = [
     icon: GitBranch,
     kicker: '/bracket',
     title: 'Full Bracket, Swiss & Vòng Bảng',
-    desc: 'Sơ đồ nhánh đấu có đường nối trực quan, Swiss Stage (2024+), Vòng Bảng (<2024) và lịch sử 2017–2026.',
+    desc: 'Sơ đồ nhánh đấu có đường nối trực quan, Swiss Stage (2024+), Vòng Bảng (<2024) và lịch sử đầy đủ 2016–2026.',
   },
   {
     to: '/giai-dau',
@@ -57,7 +57,7 @@ const HOME_PORTALS = [
     icon: Trophy,
     kicker: '/bang-vang',
     title: 'Bảng Vàng Quốc Tế',
-    desc: 'Thống kê số cúp theo khu vực (RPL, AOG, GCS), tỷ số Chung Kết và danh sách Finals MVP 2019–2026.',
+    desc: 'Thống kê đầy đủ 19 kỳ giải quốc tế (TOG, AWC, AIC, APL), tỷ số Chung Kết và Finals MVP 2017–2026.',
   },
   {
     to: '/doi-tuyen',

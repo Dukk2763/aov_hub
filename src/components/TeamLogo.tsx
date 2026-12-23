@@ -60,7 +60,8 @@ interface TeamLogoProps {
 
 export function TeamLogo({ code, size = 44, style }: TeamLogoProps) {
   const normalized = code.toUpperCase().split('/')[0].trim();
-  const logoSrc = REAL_LOGO_FILES[normalized];
+  const rawLogoSrc = REAL_LOGO_FILES[normalized];
+  const logoSrc = rawLogoSrc ? `${import.meta.env.BASE_URL}${rawLogoSrc.replace(/^\//, '')}` : undefined;
   const [imgFailed, setImgFailed] = useState(false);
 
   if (logoSrc && !imgFailed) {

@@ -7,7 +7,7 @@ interface HeroPortraitProps {
 
 export function HeroPortrait({ name, className }: HeroPortraitProps) {
   const [failed, setFailed] = useState(false);
-  const src = `/heroes/${name.toLowerCase()}.png`;
+  const src = `${import.meta.env.BASE_URL}heroes/${name.toLowerCase()}.png`;
 
   if (failed) {
     const initials = name

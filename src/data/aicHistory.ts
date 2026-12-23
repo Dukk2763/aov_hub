@@ -17,8 +17,8 @@ export const AIC_HISTORY_META = {
   headline: '9 Nhà Vô Địch Trong Lịch Sử AIC',
   intro:
     'Chín mùa giải, chín lần ngai vàng được chinh phục. Từ SMG mở đầu lịch sử, J Team, Team Flash, MAD Team, Buriram United Esports, V Gaming, Talon Esports, Bacon Time đến Full Sense, mỗi nhà vô địch đều bước qua những trận chiến nghẹt thở để biến khoảnh khắc quyết định thành di sản.',
-  coverImage: '/aic-history/cover.jpg',
-  infographicImage: '/aic-history/infographic.jpg',
+  coverImage: `${import.meta.env.BASE_URL}aic-history/cover.jpg`,
+  infographicImage: `${import.meta.env.BASE_URL}aic-history/infographic.jpg`,
   sourceUrl:
     'https://www.facebook.com/caothuLQM/posts/pfbid02DRNHPF5Lz7ACWopLS65wJmTWcN7JfCJjGYBogbHWY5HoSDP77Kp9icdsCqqU39JRl',
 };
@@ -33,7 +33,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'SMG',
     region: 'GCS',
     score: '4 – 1',
-    image: '/aic-history/aic-2017.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2017.jpg`,
     casterQuote:
       '“ChiChi nhảy tới! Dùng phong ba thẳng vào người của Henry, hạ gục được Henry, qua đó nhảy qua người XB, kết liễu được XB… Chỉ còn một mình PS Man còn sống còn đối phương là 5 người!!! Có thể chúng ta sẽ mất chức vô địch tại giải đấu lần này…”',
     story: [
@@ -50,7 +50,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'JT',
     region: 'GCS',
     score: '4 – 0',
-    image: '/aic-history/aic-2018.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2018.jpg`,
     casterQuote:
       '“Quá khó đánh! Thất bại đang tới rất gần! Rất đáng tiếc… XB! Tiếp theo là ADC, tiếp theo là DatKoii… Và đó là 4 điểm hạ gục dành cho JTeam. Yuzon bỏ trụ tốc biến. Và như vậy AIC 2018 đã có cái tên vô địch đó là J Team!!!!”',
     story: [
@@ -67,7 +67,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'FL',
     region: 'AOG',
     score: '4 – 1',
-    image: '/aic-history/aic-2019.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2019.jpg`,
     casterQuote:
       '“Đây là tình huống băng vào của chúng ta! XB lấy được mạng của First One, đó là chủ lực đầu tiên của đối phương phải nằm xuống. XB đang tỏa sáng trong tình huống này, Nunu đó là người kế tiếp phải lên bảng đếm số!! Và đây sẽ là chiến thắng dành cho đội tuyển Việt Nam!!! Và chiến thắng dành cho Team Flash.”',
     story: [
@@ -84,7 +84,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'MAD',
     region: 'GCS',
     score: '4 – 2',
-    image: '/aic-history/aic-2020.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2020.jpg`,
     casterQuote:
       '“Chúng ta đang bị mất đi dần từng người từng người một! 0322 là quá trâu, mọi thứ là quá khó. Bâng nằm lại và đó cũng là lúc hy vọng của Saigon Phantom dập tắt trong lần đầu tiên họ bước vào trận Chung Kết của một giải đấu Quốc Tế. Xin chúc mừng MAD Team với chức vô địch của AIC 2020!!!”',
     story: [
@@ -101,7 +101,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'BRU',
     region: 'RPL',
     score: '4 – 3',
-    image: '/aic-history/aic-2021.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2021.jpg`,
     casterQuote:
       '“Nunu bắt được vị trí của Maris rồi! Nunu vẫn là một con quái vật. Buriram United Esports tràn vào… Và thôi rồi V Gaming ơi!! Chức vô địch của AIC 2021 gọi tên Buriram United Esports!! Liên Quân Mobile thế giới sẽ không còn nợ Nunu một chức vô địch nào nữa!!!”',
     story: [
@@ -118,7 +118,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'VGM',
     region: 'AOG',
     score: '4 – 1',
-    image: '/aic-history/aic-2022.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2022.jpg`,
     casterQuote:
       '“Zhe lên bảng đếm số! 5 đánh 3, V Gaming ơi tràn vào đi!! Đây rồi, V Gaming đang tiến vào. 5 người của V Gaming, thời khắc này đang tới rồi. LunLun lên bảng đếm số, chúng ta băng vào nhà chính bên phía đối phương. Và đây rồi V Gaming ơi!!! V Gaming là tân vương của AIC 2022!”',
     story: [
@@ -135,7 +135,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'TLN',
     region: 'RPL',
     score: '4 – 2',
-    image: '/aic-history/aic-2023.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2023.jpg`,
     casterQuote:
       '“Luyện ngục bay vào quá đẹp từ Difoxn… Valencia CF Esports vỡ vụn mất 3 người rồi, có thể họ sẽ mất đi ván thi đấu này luôn!! TALON đang trên con đường để trở thành nhà vô địch của AIC 2023. Quét sạch dành cho TALON. Và đương kim vô địch của AIC 2023 xin được gọi tên TALON!!!!”',
     story: [
@@ -152,7 +152,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'BAC',
     region: 'RPL',
     score: '4 – 0',
-    image: '/aic-history/aic-2024.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2024.jpg`,
     casterQuote:
       '“Kai bị shutdown bởi TaoX rồi!!! Kimsensei quay lại cùng Erez ăn Caesar bạo chúa. Có lẽ là hết rồi!!! Đương kim vô địch của AIC 2024 xin được gọi tên… Bacon Time!!! 4-0 của Bacon Time trước BanMei Gaming!!! Nhà vô địch tuyệt đối của AIC 2024!!!”',
     story: [
@@ -169,7 +169,7 @@ export const AIC_HISTORY_CHAPTERS: AicChampionChapter[] = [
     championCode: 'FS',
     region: 'RPL',
     score: '4 – 1',
-    image: '/aic-history/aic-2025.jpg',
+    image: `${import.meta.env.BASE_URL}aic-history/aic-2025.jpg`,
     casterQuote:
       '“AshEarth tốc biến tụ nguyệt trảm, anh ta outplay hay!!! YuXiang bị kéo lại và thế là FW mất đi hai người! Full Sense đang tiến vào nhà chính bên phía Flash Wolves, Noar quá hay!! Nhà vô địch của giải đấu quốc tế AIC 2025 xin được gọi tên Full Sense!!!”',
     story: [

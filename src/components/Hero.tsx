@@ -16,7 +16,7 @@ export function Hero({ onSelectTournament }: HeroProps) {
         <div>
           <div className="hero-eyebrow">
             <span className="pulse-dot" />
-            Cập nhật dữ liệu Esports đến 12/2026 · AIC 2026 Playoffs
+            Lưu trữ chuẩn xác 10 năm Esports (2016 – 12/2026) · AIC 2026 Playoffs
           </div>
           <h1 className="hero-title">
             Toàn Cảnh Các Giải Đấu <span className="accent">Liên Quân Mobile</span> Đỉnh Cao
