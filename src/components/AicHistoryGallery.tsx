@@ -52,7 +52,7 @@ export function AicHistoryGallery() {
             <p className="section-subtitle">{AIC_HISTORY_META.intro}</p>
           </div>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', alignItems: 'flex-end' }}>
+          <div className="history-header-actions">
             <div className="filter-bar" aria-label="Chuyển giữa các trang lịch sử giải quốc tế">
               <Link to="/aic-history" className="filter-tab active">
                 AIC (9 mùa)
@@ -61,7 +61,7 @@ export function AicHistoryGallery() {
                 APL (6 mùa)
               </Link>
               <Link to="/awc-history" className="filter-tab">
-                AWC (3 mùa)
+                AWC &amp; TOG (4 mùa)
               </Link>
             </div>
 

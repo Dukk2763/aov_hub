@@ -77,7 +77,7 @@ export function MajorHistoryGallery({ meta, chapters }: MajorHistoryGalleryProps
               to="/awc-history"
               className={`filter-tab ${meta.code === 'AWC' ? 'active' : ''}`}
             >
-              AWC (3 mùa)
+              AWC &amp; TOG (4 mùa)
             </Link>
           </div>
         </div>

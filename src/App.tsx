@@ -56,8 +56,8 @@ const HOME_PORTALS = [
     to: '/awc-history',
     icon: Flame,
     kicker: '/awc-history',
-    title: '3 Nhà Vô Địch Lịch Sử AWC',
-    desc: 'Di sản Cúp Thế Giới AWC (2018–2021): Đêm Hollywood (Hàn Quốc), đêm Đà Nẵng (Team Flash) và dtac Talon.',
+    title: '4 Nhà Vô Địch Di Sản TOG & AWC',
+    desc: 'Di sản quốc tế TOG & AWC (2017–2021): Hà Nội (Monori Bacon), Hollywood (Hàn Quốc), Đà Nẵng (Team Flash) và dtac Talon.',
   },
   {
     to: '/bracket',

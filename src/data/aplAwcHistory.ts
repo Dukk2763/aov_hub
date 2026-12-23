@@ -146,14 +146,32 @@ export const APL_HISTORY_CHAPTERS: MajorHistoryChapter[] = [
 
 export const AWC_HISTORY_META: MajorHistoryMeta = {
   code: 'AWC',
-  seriesTag: 'AWC HISTORY · DI SẢN CÚP THẾ GIỚI LIÊN QUÂN',
-  headline: '3 Nhà Vô Địch Trong Lịch Sử AWC',
-  yearsSpan: '2018 – 2021',
+  seriesTag: 'AWC & TOG HISTORY · DI SẢN KHỞI NGUYÊN & CÚP THẾ GIỚI',
+  headline: '4 Nhà Vô Địch Di Sản TOG & AWC',
+  yearsSpan: '2017 – 2021',
   intro:
-    'Arena of Valor World Cup (AWC) là giải vô địch thế giới mang màu sắc đội tuyển quốc gia/khu vực giàu cảm xúc bậc nhất lịch sử Liên Quân Mobile — từ sân khấu Hollywood (Los Angeles 2018), đêm lịch sử Tiên Sơn (Đà Nẵng 2019) đến hành trình bất bại của dtac Talon (2021).',
+    'Từ giải đấu quốc tế đầu tiên trong lịch sử Liên Quân Mobile — Garena Throne of Glory 2017 tại Hà Nội — đến 3 kỳ Arena of Valor World Cup (Los Angeles 2018, Đà Nẵng 2019 và 2021), đây là chương di sản giàu cảm xúc nhất của Esports Liên Quân Mobile.',
 };
 
 export const AWC_HISTORY_CHAPTERS: MajorHistoryChapter[] = [
+  {
+    year: 2017,
+    title: 'Monori Bacon vs ahq White — Khởi Nguyên Quốc Tế Tại Hà Nội',
+    subtitle: 'Chung Kết Throne of Glory 2017 · Hà Nội · 15–16/07/2017',
+    matchup: 'Monori Bacon (TH) 3 – 2 ahq White (TW)',
+    champion: 'Monori Bacon',
+    championCode: 'BAC',
+    region: 'RPL',
+    score: '3 – 2',
+    fmvp: 'MeMarkz',
+    image: `${import.meta.env.BASE_URL}awc-history/tog-2017.svg`,
+    casterQuote:
+      '“Giải đấu quốc tế đầu tiên trong lịch sử Liên Quân Mobile đã khép lại bằng ván 5 nghẹt thở tại Hà Nội! MeMarkz, Cherie và 007x tỏa sáng đúng lúc — Monori Bacon xuất sắc đánh bại ahq White 3–2 để lên ngôi vô địch Garena Throne of Glory 2017!”',
+    story: [
+      'Garena Throne of Glory (TOG 2017) diễn ra ngày 15–16/07/2017 tại Hà Nội là giải đấu quốc tế đầu tiên của Liên Quân Mobile, quy tụ 8 đội tuyển mạnh nhất từ 3 khu vực đầu tiên phát hành game là Việt Nam, Thái Lan và Đài Bắc Trung Hoa.',
+      'Đội hình huyền thoại của Monori Bacon (Cherie, JameCo, MeMarkz, ReMix, 007x) đã vượt qua vòng bảng bất bại và hạ ahq White 3–2 ở trận Chung Kết kịch tính, đặt viên gạch đầu tiên cho kỷ nguyên Esports quốc tế của AOV.',
+    ],
+  },
   {
     year: 2018,
     title: 'Hàn Quốc (ahq) vs Thái Lan (IT.City Bacon) — Đêm Hollywood',
