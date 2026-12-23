@@ -1,0 +1,4343 @@
+[
+  {
+    "id": "aic2026-round1-m1",
+    "round": "Round 1",
+    "date": "Dec 3, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=IAyx72UL4iI",
+    "teamA": {
+      "code": "BME",
+      "name": "BOOM Esports VN",
+      "region": "AOG",
+      "score": 2
+    },
+    "teamB": {
+      "code": "BMG",
+      "name": "BanMei Gaming",
+      "region": "GCS",
+      "score": 1
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BME",
+        "duration": "24:06",
+        "mvpPlayer": "Failure",
+        "blue": {
+          "teamCode": "BMG",
+          "bans": [
+            "Eland'orr",
+            "Edras",
+            "Omen",
+            "Marja"
+          ],
+          "picks": [
+            "Airi",
+            "Aoi",
+            "Zata",
+            "Stuart",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "BME",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Valhein",
+            "Hayate"
+          ],
+          "picks": [
+            "Qi",
+            "Keera",
+            "Yue",
+            "Veres",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BMG",
+        "duration": "24:56",
+        "mvpPlayer": "Leduo",
+        "blue": {
+          "teamCode": "BME",
+          "bans": [
+            "Y'bneth",
+            "Rouie",
+            "Marja",
+            "Omen"
+          ],
+          "picks": [
+            "Richter",
+            "Aoi",
+            "Alice",
+            "Valhein",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "BMG",
+          "bans": [
+            "Tamyn",
+            "Dolia",
+            "Zata",
+            "Iggy"
+          ],
+          "picks": [
+            "Ata",
+            "Edras",
+            "Evita",
+            "Fennik",
+            "Baldum"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "BME",
+        "duration": "23:39",
+        "mvpPlayer": "Failure",
+        "blue": {
+          "teamCode": "BMG",
+          "bans": [
+            "Edras",
+            "Sinestrea",
+            "Evita",
+            "Lorion"
+          ],
+          "picks": [
+            "Richter",
+            "Marja",
+            "Ignis",
+            "Eland'orr",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "BME",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Keera",
+            "Nakroth"
+          ],
+          "picks": [
+            "Ryoma",
+            "Zephys",
+            "Annette",
+            "Violet",
+            "Y'bneth"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round1-m2",
+    "round": "Round 1",
+    "date": "Dec 3, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=yL6v4NIrcig",
+    "teamA": {
+      "code": "ANK",
+      "name": "ANK Gaming",
+      "region": "GCS",
+      "score": 2
+    },
+    "teamB": {
+      "code": "SLX",
+      "name": "SOLYX",
+      "region": "ASL",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "ANK",
+        "duration": "10:02",
+        "mvpPlayer": "Long",
+        "blue": {
+          "teamCode": "ANK",
+          "bans": [
+            "Y'bneth",
+            "Yue",
+            "Maloch",
+            "Richter"
+          ],
+          "picks": [
+            "Qi",
+            "Fennik",
+            "Evita",
+            "Bolt Baron",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "SLX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Mina",
+            "Florentino"
+          ],
+          "picks": [
+            "Skud",
+            "Eland'orr",
+            "Lorion",
+            "Taara",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "ANK",
+        "duration": "09:21",
+        "mvpPlayer": "WeiT",
+        "blue": {
+          "teamCode": "ANK",
+          "bans": [
+            "Dolia",
+            "Ryoma",
+            "Mina",
+            "Qi"
+          ],
+          "picks": [
+            "Marja",
+            "Aoi",
+            "Lorion",
+            "Eland'orr",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "SLX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Murad",
+            "Hayate"
+          ],
+          "picks": [
+            "Biron",
+            "Edras",
+            "Yue",
+            "Flowborn",
+            "Maloch"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round1-m3",
+    "round": "Round 1",
+    "date": "Dec 3, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=Qkf1dQhLGeI",
+    "teamA": {
+      "code": "DCG",
+      "name": "Deep Cross Gaming",
+      "region": "GCS",
+      "score": 0
+    },
+    "teamB": {
+      "code": "ONE",
+      "name": "ONE Team",
+      "region": "GCS",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "ONE",
+        "duration": "15:20",
+        "mvpPlayer": "Weilun",
+        "blue": {
+          "teamCode": "DCG",
+          "bans": [
+            "Dolia",
+            "Sinestrea",
+            "Mina",
+            "Nakroth"
+          ],
+          "picks": [
+            "Marja",
+            "Fennik",
+            "Annette",
+            "Eland'orr",
+            "Baldum"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Billow",
+            "Astrid"
+          ],
+          "picks": [
+            "Ryoma",
+            "Zephys",
+            "Evita",
+            "Violet",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "ONE",
+        "duration": "13:30",
+        "mvpPlayer": "XH (Lam Cheuk Hei)",
+        "blue": {
+          "teamCode": "DCG",
+          "bans": [
+            "Dolia",
+            "Baldum",
+            "Marja",
+            "Qi"
+          ],
+          "picks": [
+            "Yena",
+            "Billow",
+            "Evita",
+            "Violet",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Tachi",
+            "Zephys"
+          ],
+          "picks": [
+            "Richter",
+            "Sinestrea",
+            "Annette",
+            "Valhein",
+            "Thane"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round1-m4",
+    "round": "Round 1",
+    "date": "Dec 3, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=SCVSZ9Pwe4w",
+    "teamA": {
+      "code": "BRU",
+      "name": "Buriram United",
+      "region": "RPL",
+      "score": 2
+    },
+    "teamB": {
+      "code": "SGP",
+      "name": "Saigon Phantom",
+      "region": "AOG",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BRU",
+        "duration": "10:54",
+        "mvpPlayer": "AlmondP",
+        "blue": {
+          "teamCode": "SGP",
+          "bans": [
+            "Mina",
+            "Marja",
+            "Florentino",
+            "Skud"
+          ],
+          "picks": [
+            "Maloch",
+            "Sinestrea",
+            "Lorion",
+            "Zephys",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "BRU",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Valhein",
+            "Stuart"
+          ],
+          "picks": [
+            "Yena",
+            "Amily",
+            "Annette",
+            "Eland'orr",
+            "Baldum"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BRU",
+        "duration": "21:48",
+        "mvpPlayer": "Ligky",
+        "blue": {
+          "teamCode": "SGP",
+          "bans": [
+            "Y'bneth",
+            "Marja",
+            "Maloch",
+            "Tachi"
+          ],
+          "picks": [
+            "Airi",
+            "Astrid",
+            "Zata",
+            "Valhein",
+            "Baldum"
+          ]
+        },
+        "red": {
+          "teamCode": "BRU",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Billow",
+            "Aoi"
+          ],
+          "picks": [
+            "Richter",
+            "Nakroth",
+            "Evita",
+            "Flowborn",
+            "Cresht"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round1-m5",
+    "round": "Round 1",
+    "date": "Dec 4, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=sFV4OF9ytxw",
+    "teamA": {
+      "code": "FS",
+      "name": "FULL SENSE",
+      "region": "RPL",
+      "score": 0
+    },
+    "teamB": {
+      "code": "HKA",
+      "name": "Hong Kong Attitude",
+      "region": "GCS",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "HKA",
+        "duration": "16:52",
+        "mvpPlayer": "Wanyi",
+        "blue": {
+          "teamCode": "FS",
+          "bans": [
+            "Dolia",
+            "Eland'orr",
+            "Airi",
+            "Florentino"
+          ],
+          "picks": [
+            "Marja",
+            "Zephys",
+            "Evita",
+            "Fennik",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "HKA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Sinestrea",
+            "Billow"
+          ],
+          "picks": [
+            "Ryoma",
+            "Nakroth",
+            "Yue",
+            "Edras",
+            "Baldum"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "HKA",
+        "duration": "18:55",
+        "mvpPlayer": "Weinnn",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Dolia",
+            "Ryoma",
+            "Yue",
+            "Omen"
+          ],
+          "picks": [
+            "Airi",
+            "Tamyn",
+            "Liliana",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "FS",
+          "bans": [
+            "Rouie",
+            "Thane",
+            "Marja",
+            "Evita"
+          ],
+          "picks": [
+            "Yena",
+            "Zanis",
+            "Annette",
+            "Eland'orr",
+            "Baldum"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round1-m6",
+    "round": "Round 1",
+    "date": "Dec 4, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=bRvQP_PA2Io",
+    "teamA": {
+      "code": "FPL",
+      "name": "FPT Polytechnic",
+      "region": "AOG",
+      "score": 2
+    },
+    "teamB": {
+      "code": "TEN",
+      "name": "Tenacity",
+      "region": "RPL",
+      "score": 1
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "TEN",
+        "duration": "21:16",
+        "mvpPlayer": "Difoxn",
+        "blue": {
+          "teamCode": "FPL",
+          "bans": [
+            "Y'bneth",
+            "Yue",
+            "Marja",
+            "Florentino"
+          ],
+          "picks": [
+            "Yena",
+            "Billow",
+            "Evita",
+            "Fennik",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "TEN",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Ryoma",
+            "Mina"
+          ],
+          "picks": [
+            "Richter",
+            "Astrid",
+            "Alice",
+            "Eland'orr",
+            "Maloch"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FPL",
+        "duration": "17:01",
+        "mvpPlayer": "Sindhu",
+        "blue": {
+          "teamCode": "FPL",
+          "bans": [
+            "Dolia",
+            "Sinestrea",
+            "Keera",
+            "Billow"
+          ],
+          "picks": [
+            "Marja",
+            "Zanis",
+            "Rouie",
+            "Flowborn",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "TEN",
+          "bans": [
+            "Tamyn",
+            "Eland'orr",
+            "Baldum",
+            "Maloch"
+          ],
+          "picks": [
+            "Ryoma",
+            "Fennik",
+            "Lorion",
+            "Zephys",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "FPL",
+        "duration": "12:11",
+        "mvpPlayer": "Sleepy (Vietnamese Player)",
+        "blue": {
+          "teamCode": "FPL",
+          "bans": [
+            "Dolia",
+            "Rouie",
+            "Toro",
+            "Cresht"
+          ],
+          "picks": [
+            "Qi",
+            "Keera",
+            "Alice",
+            "Eland'orr",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "TEN",
+          "bans": [
+            "Tamyn",
+            "Maloch",
+            "Ryoma",
+            "Mina"
+          ],
+          "picks": [
+            "Marja",
+            "Sinestrea",
+            "Evita",
+            "Valhein",
+            "Baldum"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round1-m7",
+    "round": "Round 1",
+    "date": "Dec 4, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=U-PzwfdZkRs",
+    "teamA": {
+      "code": "FW",
+      "name": "WANIN Flash Wolves",
+      "region": "GCS",
+      "score": 2
+    },
+    "teamB": {
+      "code": "BOX",
+      "name": "Box Gaming",
+      "region": "AOG",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "FW",
+        "duration": "18:50",
+        "mvpPlayer": "Zhan",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Dolia",
+            "Eland'orr",
+            "Sinestrea",
+            "Omen"
+          ],
+          "picks": [
+            "Tamyn",
+            "Tachi",
+            "Evita",
+            "Flowborn",
+            "Toro"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Thane",
+            "Marja",
+            "Edras"
+          ],
+          "picks": [
+            "Florentino",
+            "Fennik",
+            "Lorion",
+            "Zanis",
+            "Baldum"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FW",
+        "duration": "21:15",
+        "mvpPlayer": "Zhan",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Tamyn",
+            "Dolia",
+            "Marja",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Zanis",
+            "Billow",
+            "Ignis",
+            "Eland'orr",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Y'bneth",
+            "Yue",
+            "Maloch"
+          ],
+          "picks": [
+            "Airi",
+            "Zephys",
+            "Evita",
+            "Valhein",
+            "Thane"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round1-m8",
+    "round": "Round 1",
+    "date": "Dec 4, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=0Zo-vmJrt_s",
+    "teamA": {
+      "code": "EA",
+      "name": "eArena",
+      "region": "RPL",
+      "score": 2
+    },
+    "teamB": {
+      "code": "KOG",
+      "name": "King of Gamers Club",
+      "region": "RPL",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "EA",
+        "duration": "19:59",
+        "mvpPlayer": "NBank",
+        "blue": {
+          "teamCode": "KOG",
+          "bans": [
+            "Ryoma",
+            "Dolia",
+            "Florentino",
+            "Maloch"
+          ],
+          "picks": [
+            "Biron",
+            "Eland'orr",
+            "Evita",
+            "Edras",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Baldum",
+            "Mina"
+          ],
+          "picks": [
+            "Airi",
+            "Sinestrea",
+            "Iggy",
+            "Violet",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "EA",
+        "duration": "13:14",
+        "mvpPlayer": "PJ",
+        "blue": {
+          "teamCode": "EA",
+          "bans": [
+            "Sinestrea",
+            "Y'bneth",
+            "Maloch",
+            "TeeMee"
+          ],
+          "picks": [
+            "Qi",
+            "Astrid",
+            "Rouie",
+            "Hayate",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "KOG",
+          "bans": [
+            "Eland'orr",
+            "Marja",
+            "Murad",
+            "Ryoma"
+          ],
+          "picks": [
+            "Florentino",
+            "Tamyn",
+            "Lorion",
+            "Valhein",
+            "Xeniel"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m1",
+    "round": "Round 2",
+    "date": "Dec 5, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=or7l_uUDTHM",
+    "teamA": {
+      "code": "BME",
+      "name": "BOOM Esports VN",
+      "region": "AOG",
+      "score": 0
+    },
+    "teamB": {
+      "code": "FW",
+      "name": "WANIN Flash Wolves",
+      "region": "GCS",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "FW",
+        "duration": "22:16",
+        "mvpPlayer": "YuXiang",
+        "blue": {
+          "teamCode": "BME",
+          "bans": [
+            "Eland'orr",
+            "Keera",
+            "Omen",
+            "Zephys"
+          ],
+          "picks": [
+            "Richter",
+            "Ryoma",
+            "Alice",
+            "Violet",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "FW",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Tachi",
+            "Maloch"
+          ],
+          "picks": [
+            "Max",
+            "Billow",
+            "Lorion",
+            "Fennik",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FW",
+        "duration": "19:40",
+        "mvpPlayer": "Zhenzhe",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Fennik",
+            "Eland'orr",
+            "Yue",
+            "Maloch"
+          ],
+          "picks": [
+            "Richter",
+            "Sinestrea",
+            "Evita",
+            "Stuart",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "BME",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Marja",
+            "Nakroth"
+          ],
+          "picks": [
+            "Mina",
+            "Keera",
+            "Ignis",
+            "Edras",
+            "Baldum"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m2",
+    "round": "Round 2",
+    "date": "Dec 5, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=bPhSrgHiy58",
+    "teamA": {
+      "code": "HKA",
+      "name": "Hong Kong Attitude",
+      "region": "GCS",
+      "score": 1
+    },
+    "teamB": {
+      "code": "EA",
+      "name": "eArena",
+      "region": "RPL",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "EA",
+        "duration": "10:51",
+        "mvpPlayer": "Negan",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Dolia",
+            "Sinestrea",
+            "Mina",
+            "Violet"
+          ],
+          "picks": [
+            "Biron",
+            "Eland'orr",
+            "Evita",
+            "Fennik",
+            "Baldum"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Edras",
+            "Flowborn"
+          ],
+          "picks": [
+            "Qi",
+            "Astrid",
+            "Iggy",
+            "Capheny",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "HKA",
+        "duration": "24:11",
+        "mvpPlayer": "Wanyi",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Eland'orr",
+            "Dolia",
+            "Omen",
+            "Airi"
+          ],
+          "picks": [
+            "Ryoma",
+            "Edras",
+            "Dirak",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Iggy",
+            "Lorion"
+          ],
+          "picks": [
+            "Florentino",
+            "Sinestrea",
+            "Yue",
+            "Stuart",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "EA",
+        "duration": "10:16",
+        "mvpPlayer": "Jakkapat",
+        "blue": {
+          "teamCode": "EA",
+          "bans": [
+            "Sinestrea",
+            "Rouie",
+            "Valhein",
+            "Qi"
+          ],
+          "picks": [
+            "Marja",
+            "Zanis",
+            "Zata",
+            "Hayate",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "HKA",
+          "bans": [
+            "Eland'orr",
+            "Tamyn",
+            "Tachi",
+            "Violet"
+          ],
+          "picks": [
+            "Bolt Baron",
+            "Nakroth",
+            "Annette",
+            "Murad",
+            "Thane"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m3",
+    "round": "Round 2",
+    "date": "Dec 5, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=iQ3iRwiKZr0",
+    "teamA": {
+      "code": "ANK",
+      "name": "ANK Gaming",
+      "region": "GCS",
+      "score": 2
+    },
+    "teamB": {
+      "code": "ONE",
+      "name": "ONE Team",
+      "region": "GCS",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "ANK",
+        "duration": "16:15",
+        "mvpPlayer": "LiTing",
+        "blue": {
+          "teamCode": "ONE",
+          "bans": [
+            "Y'bneth",
+            "Sinestrea",
+            "Tachi",
+            "Marja"
+          ],
+          "picks": [
+            "Yena",
+            "Zephys",
+            "Annette",
+            "Valhein",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "ANK",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Richter",
+            "Astrid"
+          ],
+          "picks": [
+            "Skud",
+            "Violet",
+            "Evita",
+            "Ryoma",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "ANK",
+        "duration": "13:40",
+        "mvpPlayer": "Long",
+        "blue": {
+          "teamCode": "ANK",
+          "bans": [
+            "Dolia",
+            "Evita",
+            "Violet",
+            "Alice"
+          ],
+          "picks": [
+            "Qi",
+            "Enzo",
+            "Zata",
+            "Eland'orr",
+            "Veres"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Lorion",
+            "Yue"
+          ],
+          "picks": [
+            "Richter",
+            "Sinestrea",
+            "Liliana",
+            "Capheny",
+            "Y'bneth"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m4",
+    "round": "Round 2",
+    "date": "Dec 5, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=_jkqi2a7Rdc",
+    "teamA": {
+      "code": "FPL",
+      "name": "FPT Polytechnic",
+      "region": "AOG",
+      "score": 2
+    },
+    "teamB": {
+      "code": "BRU",
+      "name": "Buriram United",
+      "region": "RPL",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "FPL",
+        "duration": "24:48",
+        "mvpPlayer": "Sindhu",
+        "blue": {
+          "teamCode": "BRU",
+          "bans": [
+            "Eland'orr",
+            "Baldum",
+            "Sinestrea",
+            "Florentino"
+          ],
+          "picks": [
+            "Biron",
+            "Nakroth",
+            "Evita",
+            "Flowborn",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "FPL",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Marja",
+            "Airi"
+          ],
+          "picks": [
+            "Zanis",
+            "Billow",
+            "Lorion",
+            "Fennik",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FPL",
+        "duration": "12:05",
+        "mvpPlayer": "Sleepy (Vietnamese Player)",
+        "blue": {
+          "teamCode": "BRU",
+          "bans": [
+            "Eland'orr",
+            "Y'bneth",
+            "Keera",
+            "Butterfly"
+          ],
+          "picks": [
+            "Richter",
+            "Billow",
+            "Yue",
+            "Capheny",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "FPL",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Marja",
+            "Lorion"
+          ],
+          "picks": [
+            "Mina",
+            "Edras",
+            "Alice",
+            "Violet",
+            "TeeMee"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m5",
+    "round": "Round 2",
+    "date": "Dec 6, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=TguYg2JBspI",
+    "teamA": {
+      "code": "SGP",
+      "name": "Saigon Phantom",
+      "region": "AOG",
+      "score": 0
+    },
+    "teamB": {
+      "code": "KOG",
+      "name": "King of Gamers Club",
+      "region": "RPL",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "KOG",
+        "duration": "18:26",
+        "mvpPlayer": "Cinderella",
+        "blue": {
+          "teamCode": "KOG",
+          "bans": [
+            "Dolia",
+            "Sinestrea",
+            "Nakroth",
+            "Zephys"
+          ],
+          "picks": [
+            "Marja",
+            "Billow",
+            "Evita",
+            "Eland'orr",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "SGP",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Florentino",
+            "Maloch"
+          ],
+          "picks": [
+            "Mina",
+            "Zanis",
+            "Lorion",
+            "Valhein",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "KOG",
+        "duration": "18:45",
+        "mvpPlayer": "BASKUNG",
+        "blue": {
+          "teamCode": "KOG",
+          "bans": [
+            "Eland'orr",
+            "Dolia",
+            "Baldum",
+            "TeeMee"
+          ],
+          "picks": [
+            "Ryoma",
+            "Keera",
+            "Annette",
+            "Edras",
+            "Maloch"
+          ]
+        },
+        "red": {
+          "teamCode": "SGP",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Valhein",
+            "Fennik"
+          ],
+          "picks": [
+            "Richter",
+            "Sinestrea",
+            "Evita",
+            "Marja",
+            "Roxie"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m6",
+    "round": "Round 2",
+    "date": "Dec 6, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=9-eNwFOcCog",
+    "teamA": {
+      "code": "FS",
+      "name": "FULL SENSE",
+      "region": "RPL",
+      "score": 2
+    },
+    "teamB": {
+      "code": "TEN",
+      "name": "Tenacity",
+      "region": "RPL",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "FS",
+        "duration": "14:17",
+        "mvpPlayer": "Agetsive",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Y'bneth",
+            "Evita",
+            "Marja",
+            "Florentino"
+          ],
+          "picks": [
+            "Taara",
+            "Astrid",
+            "Annette",
+            "Violet",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "FS",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Stuart",
+            "Valhein"
+          ],
+          "picks": [
+            "Airi",
+            "Nakroth",
+            "Liliana",
+            "Eland'orr",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FS",
+        "duration": "16:57",
+        "mvpPlayer": "Overone",
+        "blue": {
+          "teamCode": "FS",
+          "bans": [
+            "Sinestrea",
+            "Alice",
+            "Eland'orr",
+            "Airi"
+          ],
+          "picks": [
+            "Tamyn",
+            "Billow",
+            "Iggy",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "TEN",
+          "bans": [
+            "Rouie",
+            "Dolia",
+            "Florentino",
+            "Zanis"
+          ],
+          "picks": [
+            "Skud",
+            "Nakroth",
+            "Evita",
+            "Maloch",
+            "TeeMee"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m7",
+    "round": "Round 2",
+    "date": "Dec 6, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=B6lYjenwZ3M",
+    "teamA": {
+      "code": "DCG",
+      "name": "Deep Cross Gaming",
+      "region": "GCS",
+      "score": 0
+    },
+    "teamB": {
+      "code": "BOX",
+      "name": "Box Gaming",
+      "region": "AOG",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BOX",
+        "duration": "11:31",
+        "mvpPlayer": "08QT",
+        "blue": {
+          "teamCode": "DCG",
+          "bans": [
+            "Dolia",
+            "Sinestrea",
+            "Biron",
+            "Qi"
+          ],
+          "picks": [
+            "Marja",
+            "Nakroth",
+            "Liliana",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Alice",
+            "Lorion"
+          ],
+          "picks": [
+            "Ryoma",
+            "Billow",
+            "Evita",
+            "Eland'orr",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BOX",
+        "duration": "16:59",
+        "mvpPlayer": "Ciara",
+        "blue": {
+          "teamCode": "DCG",
+          "bans": [
+            "Sinestrea",
+            "Marja",
+            "Florentino",
+            "Airi"
+          ],
+          "picks": [
+            "Biron",
+            "Astrid",
+            "Annette",
+            "Eland'orr",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Maloch",
+            "Billow"
+          ],
+          "picks": [
+            "Qi",
+            "Nakroth",
+            "Lorion",
+            "Valhein",
+            "Y'bneth"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round2-m8",
+    "round": "Round 2",
+    "date": "Dec 6, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=kls8RO4Y_6s",
+    "teamA": {
+      "code": "BMG",
+      "name": "BanMei Gaming",
+      "region": "GCS",
+      "score": 2
+    },
+    "teamB": {
+      "code": "SLX",
+      "name": "SOLYX",
+      "region": "ASL",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BMG",
+        "duration": "21:37",
+        "mvpPlayer": "Caiii",
+        "blue": {
+          "teamCode": "BMG",
+          "bans": [
+            "Dolia",
+            "Sinestrea",
+            "Marja",
+            "Florentino"
+          ],
+          "picks": [
+            "Biron",
+            "Billow",
+            "Evita",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "SLX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Zanis",
+            "Eland'orr"
+          ],
+          "picks": [
+            "Qi",
+            "Edras",
+            "Lorion",
+            "Flowborn",
+            "Maloch"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BMG",
+        "duration": "14:42",
+        "mvpPlayer": "Kai (Taiwanese Player)",
+        "blue": {
+          "teamCode": "BMG",
+          "bans": [
+            "Y'bneth",
+            "Dolia",
+            "Ryoma",
+            "Mina"
+          ],
+          "picks": [
+            "Marja",
+            "Zephys",
+            "Annette",
+            "Valhein",
+            "Baldum"
+          ]
+        },
+        "red": {
+          "teamCode": "SLX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Lorion",
+            "Alice"
+          ],
+          "picks": [
+            "Biron",
+            "Eland'orr",
+            "Evita",
+            "Fennik",
+            "Wiro"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m1",
+    "round": "Round 3",
+    "date": "Dec 9, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=D_yBhd2AeQQ",
+    "teamA": {
+      "code": "FW",
+      "name": "WANIN Flash Wolves",
+      "region": "GCS",
+      "score": 1
+    },
+    "teamB": {
+      "code": "FPL",
+      "name": "FPT Polytechnic",
+      "region": "AOG",
+      "score": 3
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "FW",
+        "duration": "15:47",
+        "mvpPlayer": "NaiLiu",
+        "blue": {
+          "teamCode": "FPL",
+          "bans": [
+            "Y'bneth",
+            "Thane",
+            "Billow",
+            "Nakroth"
+          ],
+          "picks": [
+            "Florentino",
+            "Sinestrea",
+            "Evita",
+            "Fennik",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "FW",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Airi",
+            "Marja"
+          ],
+          "picks": [
+            "Murad",
+            "Tachi",
+            "Liliana",
+            "Violet",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FPL",
+        "duration": "14:26",
+        "mvpPlayer": "Sindhu",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Eland'orr",
+            "Y'bneth",
+            "Marja",
+            "Tachi"
+          ],
+          "picks": [
+            "Yena",
+            "Taara",
+            "Zata",
+            "Capheny",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "FPL",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Nakroth",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Skud",
+            "Billow",
+            "Lorion",
+            "Flowborn",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "FPL",
+        "duration": "17:21",
+        "mvpPlayer": "Vịt",
+        "blue": {
+          "teamCode": "FPL",
+          "bans": [
+            "Lorion",
+            "Thane",
+            "Sinestrea",
+            "Nakroth"
+          ],
+          "picks": [
+            "Airi",
+            "Edras",
+            "Liliana",
+            "Eland'orr",
+            "Baldum"
+          ]
+        },
+        "red": {
+          "teamCode": "FW",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Alice",
+            "Marja"
+          ],
+          "picks": [
+            "Omen",
+            "Keera",
+            "Evita",
+            "Flowborn",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "FPL",
+        "duration": "23:27",
+        "mvpPlayer": "Sleepy (Vietnamese Player)",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Marja",
+            "Violet",
+            "Murad",
+            "Qi"
+          ],
+          "picks": [
+            "Florentino",
+            "Nakroth",
+            "Iggy",
+            "Eland'orr",
+            "Baldum"
+          ]
+        },
+        "red": {
+          "teamCode": "FPL",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Lorion",
+            "Billow"
+          ],
+          "picks": [
+            "Richter",
+            "Butterfly",
+            "Alice",
+            "Capheny",
+            "TeeMee"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m2",
+    "round": "Round 3",
+    "date": "Dec 9, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=JvpO0wv2als",
+    "teamA": {
+      "code": "EA",
+      "name": "eArena",
+      "region": "RPL",
+      "score": 0
+    },
+    "teamB": {
+      "code": "ANK",
+      "name": "ANK Gaming",
+      "region": "GCS",
+      "score": 3
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "ANK",
+        "duration": "20:28",
+        "mvpPlayer": "Long",
+        "blue": {
+          "teamCode": "ANK",
+          "bans": [
+            "Y'bneth",
+            "Yue",
+            "Maloch",
+            "Mina"
+          ],
+          "picks": [
+            "Airi",
+            "Aoi",
+            "Evita",
+            "Ryoma",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Valhein",
+            "Eland'orr"
+          ],
+          "picks": [
+            "Richter",
+            "Astrid",
+            "Zata",
+            "Stuart",
+            "Dolia"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "ANK",
+        "duration": "16:48",
+        "mvpPlayer": "Long",
+        "blue": {
+          "teamCode": "EA",
+          "bans": [
+            "Dolia",
+            "Y'bneth",
+            "Biron",
+            "Mina"
+          ],
+          "picks": [
+            "Marja",
+            "Billow",
+            "Iggy",
+            "Eland'orr",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "ANK",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Lorion",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Qi",
+            "TeeMee",
+            "Alice",
+            "Violet",
+            "Zephys"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "ANK",
+        "duration": "14:15",
+        "mvpPlayer": "Tao (Taiwanese Player)",
+        "blue": {
+          "teamCode": "EA",
+          "bans": [
+            "Dolia",
+            "Baldum",
+            "Florentino",
+            "Marja"
+          ],
+          "picks": [
+            "Skud",
+            "Zanis",
+            "Lorion",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "ANK",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Maloch",
+            "Alice"
+          ],
+          "picks": [
+            "Veres",
+            "Fennik",
+            "Yue",
+            "Bolt Baron",
+            "Toro"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m3",
+    "round": "Round 3",
+    "date": "Dec 9, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=AoXZ3xM4nsM",
+    "teamA": {
+      "code": "BRU",
+      "name": "Buriram United",
+      "region": "RPL",
+      "score": 2
+    },
+    "teamB": {
+      "code": "FS",
+      "name": "FULL SENSE",
+      "region": "RPL",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BRU",
+        "duration": "16:26",
+        "mvpPlayer": "NuNu",
+        "blue": {
+          "teamCode": "BRU",
+          "bans": [
+            "Y'bneth",
+            "Thane",
+            "Marja",
+            "Florentino"
+          ],
+          "picks": [
+            "Zanis",
+            "Eland'orr",
+            "Evita",
+            "Edras",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "FS",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Billow",
+            "Nakroth"
+          ],
+          "picks": [
+            "Ryoma",
+            "Tachi",
+            "Annette",
+            "Stuart",
+            "Dolia"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BRU",
+        "duration": "19:10",
+        "mvpPlayer": "NuNu",
+        "blue": {
+          "teamCode": "BRU",
+          "bans": [
+            "Evita",
+            "Baldum",
+            "Iggy",
+            "Marja"
+          ],
+          "picks": [
+            "Airi",
+            "Zephys",
+            "Annette",
+            "Stuart",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "FS",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Billow",
+            "Astrid"
+          ],
+          "picks": [
+            "Richter",
+            "Nakroth",
+            "Liliana",
+            "Fennik",
+            "Thane"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m4",
+    "round": "Round 3",
+    "date": "Dec 9, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=dUl77ELt5N8",
+    "teamA": {
+      "code": "BMG",
+      "name": "BanMei Gaming",
+      "region": "GCS",
+      "score": 1
+    },
+    "teamB": {
+      "code": "HKA",
+      "name": "Hong Kong Attitude",
+      "region": "GCS",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "HKA",
+        "duration": "08:17",
+        "mvpPlayer": "Weinnn",
+        "blue": {
+          "teamCode": "BMG",
+          "bans": [
+            "Y'bneth",
+            "Dolia",
+            "Marja",
+            "Airi"
+          ],
+          "picks": [
+            "Richter",
+            "Nakroth",
+            "Evita",
+            "Violet",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "HKA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Zephys",
+            "Zanis"
+          ],
+          "picks": [
+            "Qi",
+            "Eland'orr",
+            "Yue",
+            "Edras",
+            "Baldum"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BMG",
+        "duration": "17:31",
+        "mvpPlayer": "Kai (Taiwanese Player)",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Dolia",
+            "Baldum",
+            "Zanis",
+            "Mina"
+          ],
+          "picks": [
+            "Biron",
+            "Billow",
+            "Ignis",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "BMG",
+          "bans": [
+            "Tamyn",
+            "Fennik",
+            "Zata",
+            "Evita"
+          ],
+          "picks": [
+            "Veres",
+            "Sinestrea",
+            "Lorion",
+            "Valhein",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "HKA",
+        "duration": "23:21",
+        "mvpPlayer": "Takeshi",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Baldum",
+            "Y'bneth",
+            "Maloch",
+            "Omen"
+          ],
+          "picks": [
+            "Airi",
+            "Nakroth",
+            "Evita",
+            "Stuart",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "BMG",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Ryoma",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Marja",
+            "Billow",
+            "Liliana",
+            "Flowborn",
+            "TeeMee"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m5",
+    "round": "Round 3",
+    "date": "Dec 10, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=fRY7cSruD9Q",
+    "teamA": {
+      "code": "KOG",
+      "name": "King of Gamers Club",
+      "region": "RPL",
+      "score": 1
+    },
+    "teamB": {
+      "code": "ONE",
+      "name": "ONE Team",
+      "region": "GCS",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "ONE",
+        "duration": "14:36",
+        "mvpPlayer": "Fong",
+        "blue": {
+          "teamCode": "KOG",
+          "bans": [
+            "Sinestrea",
+            "Dolia",
+            "Marja",
+            "Florentino"
+          ],
+          "picks": [
+            "Zanis",
+            "Keera",
+            "Evita",
+            "Eland'orr",
+            "Baldum"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Edras",
+            "Billow"
+          ],
+          "picks": [
+            "Airi",
+            "Zephys",
+            "Iggy",
+            "Violet",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "KOG",
+        "duration": "23:15",
+        "mvpPlayer": "Nightza",
+        "blue": {
+          "teamCode": "ONE",
+          "bans": [
+            "Y'bneth",
+            "Dolia",
+            "Marja",
+            "Airi"
+          ],
+          "picks": [
+            "Richter",
+            "Zanis",
+            "Evita",
+            "Edras",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "KOG",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Sinestrea",
+            "Eland'orr"
+          ],
+          "picks": [
+            "Florentino",
+            "Billow",
+            "Yue",
+            "Violet",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "ONE",
+        "duration": "19:16",
+        "mvpPlayer": "Inu",
+        "blue": {
+          "teamCode": "KOG",
+          "bans": [
+            "Eland'orr",
+            "Dolia",
+            "Florentino",
+            "Marja"
+          ],
+          "picks": [
+            "Mina",
+            "Fennik",
+            "Annette",
+            "Edras",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Tachi",
+            "Ryoma"
+          ],
+          "picks": [
+            "Yena",
+            "Sinestrea",
+            "Alice",
+            "Valhein",
+            "Wiro"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m6",
+    "round": "Round 3",
+    "date": "Dec 10, 2026",
+    "format": "Bo3",
+    "vod": "https://www.youtube.com/watch?v=X4ENtAQHNmI",
+    "teamA": {
+      "code": "BME",
+      "name": "BOOM Esports VN",
+      "region": "AOG",
+      "score": 2
+    },
+    "teamB": {
+      "code": "BOX",
+      "name": "Box Gaming",
+      "region": "AOG",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BME",
+        "duration": "21:22",
+        "mvpPlayer": "Failure",
+        "blue": {
+          "teamCode": "BME",
+          "bans": [
+            "Y'bneth",
+            "Thane",
+            "Omen",
+            "Marja"
+          ],
+          "picks": [
+            "Airi",
+            "Zanis",
+            "Annette",
+            "Valhein",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Billow",
+            "Astrid"
+          ],
+          "picks": [
+            "Murad",
+            "Nakroth",
+            "Lorion",
+            "Eland'orr",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BME",
+        "duration": "17:14",
+        "mvpPlayer": "ĐứcTiệp",
+        "blue": {
+          "teamCode": "BOX",
+          "bans": [
+            "Eland'orr",
+            "Sinestrea",
+            "Florentino",
+            "Maloch"
+          ],
+          "picks": [
+            "Biron",
+            "Zanis",
+            "Alice",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "BME",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Keera",
+            "Billow"
+          ],
+          "picks": [
+            "Veres",
+            "Tachi",
+            "Lorion",
+            "Flowborn",
+            "TeeMee"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m7",
+    "round": "Round 3",
+    "date": "Dec 10, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=mu4iY8sUqdY",
+    "teamA": {
+      "code": "SLX",
+      "name": "SOLYX",
+      "region": "ASL",
+      "score": 1
+    },
+    "teamB": {
+      "code": "DCG",
+      "name": "Deep Cross Gaming",
+      "region": "GCS",
+      "score": 3
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "DCG",
+        "duration": "19:05",
+        "mvpPlayer": "XinChen",
+        "blue": {
+          "teamCode": "DCG",
+          "bans": [
+            "Y'bneth",
+            "Sinestrea",
+            "Ryoma",
+            "Nakroth"
+          ],
+          "picks": [
+            "Marja",
+            "Eland'orr",
+            "Annette",
+            "Maloch",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "SLX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Lorion",
+            "Alice"
+          ],
+          "picks": [
+            "Biron",
+            "Zephys",
+            "Evita",
+            "Violet",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "SLX",
+        "duration": "10:12",
+        "mvpPlayer": "Myra",
+        "blue": {
+          "teamCode": "DCG",
+          "bans": [
+            "Sinestrea",
+            "Y'bneth",
+            "Marja",
+            "Qi"
+          ],
+          "picks": [
+            "Yena",
+            "Billow",
+            "Yue",
+            "Stuart",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "SLX",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Evita",
+            "Ignis"
+          ],
+          "picks": [
+            "Skud",
+            "Edras",
+            "Alice",
+            "Valhein",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "DCG",
+        "duration": "16:16",
+        "mvpPlayer": "Xcen",
+        "blue": {
+          "teamCode": "SLX",
+          "bans": [
+            "Y'bneth",
+            "Valhein",
+            "Astrid",
+            "Tachi"
+          ],
+          "picks": [
+            "Richter",
+            "Fennik",
+            "Liliana",
+            "Flowborn Mm",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "DCG",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Nakroth",
+            "Billow"
+          ],
+          "picks": [
+            "Taara",
+            "Sinestrea",
+            "Evita",
+            "Hayate",
+            "Dolia"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "DCG",
+        "duration": "09:42",
+        "mvpPlayer": "YouLun",
+        "blue": {
+          "teamCode": "DCG",
+          "bans": [
+            "Sinestrea",
+            "Maloch",
+            "Nakroth",
+            "Marja"
+          ],
+          "picks": [
+            "Airi",
+            "Butterfly",
+            "Lorion",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "SLX",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Mina",
+            "Florentino"
+          ],
+          "picks": [
+            "Zanis",
+            "Billow",
+            "Zata",
+            "Eland'orr",
+            "Baldum"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round3-m8",
+    "round": "Round 3",
+    "date": "Dec 10, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=T1mIC2oiWxY",
+    "teamA": {
+      "code": "TEN",
+      "name": "Tenacity",
+      "region": "RPL",
+      "score": 3
+    },
+    "teamB": {
+      "code": "SGP",
+      "name": "Saigon Phantom",
+      "region": "AOG",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "SGP",
+        "duration": "14:40",
+        "mvpPlayer": "Nolan",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Y'bneth",
+            "Thane",
+            "Billow",
+            "Yue"
+          ],
+          "picks": [
+            "Biron",
+            "Astrid",
+            "Liliana",
+            "Maloch",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "SGP",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Ryoma",
+            "Zata"
+          ],
+          "picks": [
+            "Marja",
+            "Nakroth",
+            "Lorion",
+            "Valhein",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "TEN",
+        "duration": "13:47",
+        "mvpPlayer": "Erez",
+        "blue": {
+          "teamCode": "SGP",
+          "bans": [
+            "Marja",
+            "Valhein",
+            "Florentino",
+            "Evita"
+          ],
+          "picks": [
+            "Zanis",
+            "Billow",
+            "Zata",
+            "Flowborn",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "TEN",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Liliana",
+            "Iggy"
+          ],
+          "picks": [
+            "Richter",
+            "Keera",
+            "Alice",
+            "Eland'orr",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "TEN",
+        "duration": "21:44",
+        "mvpPlayer": "Erez",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Eland'orr",
+            "Dolia",
+            "Richter",
+            "Florentino"
+          ],
+          "picks": [
+            "Airi",
+            "Zanis",
+            "Iggy",
+            "Fennik",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "SGP",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Marja",
+            "Valhein"
+          ],
+          "picks": [
+            "Ryoma",
+            "Sinestrea",
+            "Liliana",
+            "Edras",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "SGP",
+        "duration": "09:42",
+        "mvpPlayer": "Nolan",
+        "blue": {
+          "teamCode": "SGP",
+          "bans": [
+            "Marja",
+            "Valhein",
+            "Mina",
+            "Thane"
+          ],
+          "picks": [
+            "Richter",
+            "Astrid",
+            "Evita",
+            "Eland'orr",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "TEN",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Keera",
+            "Maloch"
+          ],
+          "picks": [
+            "Skud",
+            "Billow",
+            "Lorion",
+            "Violet",
+            "Toro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 5,
+        "winnerCode": "TEN",
+        "duration": "17:42",
+        "mvpPlayer": "PogPog",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Maloch",
+            "Alice",
+            "Biron",
+            "Taara"
+          ],
+          "picks": [
+            "Marja",
+            "Nakroth",
+            "Annette",
+            "Valhein",
+            "Cresht"
+          ]
+        },
+        "red": {
+          "teamCode": "SGP",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Sinestrea",
+            "Thane"
+          ],
+          "picks": [
+            "Qi",
+            "Zephys",
+            "Iggy",
+            "Violet",
+            "Baldum"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round4-m1",
+    "round": "Round 4",
+    "date": "Dec 11, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=712SB6iIjr4",
+    "teamA": {
+      "code": "HKA",
+      "name": "Hong Kong Attitude",
+      "region": "GCS",
+      "score": 3
+    },
+    "teamB": {
+      "code": "ONE",
+      "name": "ONE Team",
+      "region": "GCS",
+      "score": 2
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "ONE",
+        "duration": "26:55",
+        "mvpPlayer": "Weilun",
+        "blue": {
+          "teamCode": "ONE",
+          "bans": [
+            "Sinestrea",
+            "Violet",
+            "Marja",
+            "Qi"
+          ],
+          "picks": [
+            "Yena",
+            "Nakroth",
+            "Evita",
+            "Eland'orr",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "HKA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Richter",
+            "Edras"
+          ],
+          "picks": [
+            "Ryoma",
+            "Zephys",
+            "Iggy",
+            "Capheny",
+            "Baldum"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "HKA",
+        "duration": "10:01",
+        "mvpPlayer": "Weinnn",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Dolia",
+            "Sinestrea",
+            "Marja",
+            "Omen"
+          ],
+          "picks": [
+            "Airi",
+            "Astrid",
+            "Liliana",
+            "Eland'orr",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Nakroth",
+            "Billow"
+          ],
+          "picks": [
+            "Roxie",
+            "Zephys",
+            "Yue",
+            "Violet",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "ONE",
+        "duration": "14:35",
+        "mvpPlayer": "Inu",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Sinestrea",
+            "Ryoma",
+            "TeeMee",
+            "Baldum"
+          ],
+          "picks": [
+            "Marja",
+            "Nakroth",
+            "Zata",
+            "Edras",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Tachi",
+            "Lorion"
+          ],
+          "picks": [
+            "Biron",
+            "Billow",
+            "Alice",
+            "Valhein",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "HKA",
+        "duration": "22:46",
+        "mvpPlayer": "Wanyi",
+        "blue": {
+          "teamCode": "HKA",
+          "bans": [
+            "Sinestrea",
+            "Dolia",
+            "Marja",
+            "Omen"
+          ],
+          "picks": [
+            "Richter",
+            "Keera",
+            "Yue",
+            "Violet",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Billow",
+            "Tachi"
+          ],
+          "picks": [
+            "Skud",
+            "Zanis",
+            "Mganga",
+            "Flowborn Mm",
+            "Enzo"
+          ]
+        }
+      },
+      {
+        "gameNumber": 5,
+        "winnerCode": "HKA",
+        "duration": "09:24",
+        "mvpPlayer": "Weinnn",
+        "blue": {
+          "teamCode": "ONE",
+          "bans": [
+            "Evita",
+            "Thane",
+            "Omen",
+            "Mina"
+          ],
+          "picks": [
+            "Ryoma",
+            "Sinestrea",
+            "Lorion",
+            "Stuart",
+            "Dyadia"
+          ]
+        },
+        "red": {
+          "teamCode": "HKA",
+          "bans": [
+            "Tamyn",
+            "Marja",
+            "Airi",
+            "Richter"
+          ],
+          "picks": [
+            "Florentino",
+            "Billow",
+            "Rouie",
+            "Fennik",
+            "Toro"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round4-m2",
+    "round": "Round 4",
+    "date": "Dec 11, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=me3xZSFL26I",
+    "teamA": {
+      "code": "BRU",
+      "name": "Buriram United",
+      "region": "RPL",
+      "score": 3
+    },
+    "teamB": {
+      "code": "EA",
+      "name": "eArena",
+      "region": "RPL",
+      "score": 1
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BRU",
+        "duration": "22:53",
+        "mvpPlayer": "AlmondP",
+        "blue": {
+          "teamCode": "BRU",
+          "bans": [
+            "Y'bneth",
+            "Dolia",
+            "Zanis",
+            "Florentino"
+          ],
+          "picks": [
+            "Taara",
+            "Billow",
+            "Evita",
+            "Valhein",
+            "Toro"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Ryoma",
+            "Qi"
+          ],
+          "picks": [
+            "Marja",
+            "Eland'orr",
+            "Iggy",
+            "Maloch",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BRU",
+        "duration": "13:50",
+        "mvpPlayer": "AlmondP",
+        "blue": {
+          "teamCode": "BRU",
+          "bans": [
+            "Evita",
+            "Baldum",
+            "Astrid",
+            "Zanis"
+          ],
+          "picks": [
+            "Airi",
+            "Tamyn",
+            "Annette",
+            "Stuart",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Eland'orr",
+            "Marja",
+            "Maloch"
+          ],
+          "picks": [
+            "Richter",
+            "Fennik",
+            "Alice",
+            "Bolt Baron",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "EA",
+        "duration": "20:23",
+        "mvpPlayer": "PJ",
+        "blue": {
+          "teamCode": "BRU",
+          "bans": [
+            "Tamyn",
+            "Evita",
+            "Florentino",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Marja",
+            "Eland'orr",
+            "Dirak",
+            "Edras",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Y'bneth",
+            "Iggy",
+            "Lorion"
+          ],
+          "picks": [
+            "Ryoma",
+            "Zanis",
+            "Yue",
+            "Capheny",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "BRU",
+        "duration": "19:09",
+        "mvpPlayer": "Littleboyz",
+        "blue": {
+          "teamCode": "EA",
+          "bans": [
+            "TeeMee",
+            "Y'bneth",
+            "Richter",
+            "Murad"
+          ],
+          "picks": [
+            "Florentino",
+            "Nakroth",
+            "Liliana",
+            "Taara",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "BRU",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Billow",
+            "Stuart"
+          ],
+          "picks": [
+            "Bolt Baron",
+            "Sinestrea",
+            "Zata",
+            "Fennik",
+            "Dolia"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round4-m3",
+    "round": "Round 4",
+    "date": "Dec 11, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=O0ccKRr7Hoo",
+    "teamA": {
+      "code": "FW",
+      "name": "WANIN Flash Wolves",
+      "region": "GCS",
+      "score": 0
+    },
+    "teamB": {
+      "code": "BME",
+      "name": "BOOM Esports VN",
+      "region": "AOG",
+      "score": 3
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BME",
+        "duration": "23:12",
+        "mvpPlayer": "Failure",
+        "blue": {
+          "teamCode": "BME",
+          "bans": [
+            "Y'bneth",
+            "Flowborn Mm",
+            "Omen",
+            "Marja"
+          ],
+          "picks": [
+            "Airi",
+            "Nakroth",
+            "Annette",
+            "Valhein",
+            "Dolia"
+          ]
+        },
+        "red": {
+          "teamCode": "FW",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Astrid",
+            "Tachi"
+          ],
+          "picks": [
+            "Richter",
+            "Zephys",
+            "Liliana",
+            "Eland'orr",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "BME",
+        "duration": "13:54",
+        "mvpPlayer": "Anne",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Eland'orr",
+            "Flowborn Mm",
+            "Alice",
+            "Zata"
+          ],
+          "picks": [
+            "Airi",
+            "Billow",
+            "Lorion",
+            "Violet",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "BME",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Yue",
+            "Marja"
+          ],
+          "picks": [
+            "Omen",
+            "Fennik",
+            "Iggy",
+            "Edras",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "BME",
+        "duration": "18:55",
+        "mvpPlayer": "ĐứcTiệp",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Y'bneth",
+            "Thane",
+            "Keera",
+            "Billow"
+          ],
+          "picks": [
+            "Qi",
+            "Astrid",
+            "Annette",
+            "Hayate",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "BME",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Tachi",
+            "Nakroth"
+          ],
+          "picks": [
+            "Skud",
+            "Sinestrea",
+            "Alice",
+            "Flowborn Mm",
+            "Toro"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round4-m4",
+    "round": "Round 4",
+    "date": "Dec 12, 2026",
+    "format": "Bo5",
+    "vod": "",
+    "teamA": {
+      "code": "KOG",
+      "name": "King of Gamers Club",
+      "region": "RPL",
+      "score": 1
+    },
+    "teamB": {
+      "code": "BOX",
+      "name": "Box Gaming",
+      "region": "AOG",
+      "score": 3
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BOX",
+        "duration": "18:00",
+        "mvpPlayer": "TriNguyen",
+        "blue": {
+          "teamCode": "KOG",
+          "bans": [
+            "Violet",
+            "Valhein",
+            "Florentino",
+            "Maloch"
+          ],
+          "picks": [
+            "Mina",
+            "Tamyn",
+            "Evita",
+            "Elsu",
+            "Toro"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Eland'orr",
+            "Stuart",
+            "Edras"
+          ],
+          "picks": [
+            "Airi",
+            "Sinestrea",
+            "Lorion",
+            "Fennik",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "KOG",
+        "duration": "18:37",
+        "mvpPlayer": "PuPu",
+        "blue": {
+          "teamCode": "BOX",
+          "bans": [
+            "Sinestrea",
+            "Dolia",
+            "Marja",
+            "Florentino"
+          ],
+          "picks": [
+            "Richter",
+            "Keera",
+            "Evita",
+            "Eland'orr",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "KOG",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Tachi",
+            "Edras"
+          ],
+          "picks": [
+            "Ryoma",
+            "Zanis",
+            "Alice",
+            "Violet",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "BOX",
+        "duration": "18:09",
+        "mvpPlayer": "TriNguyen",
+        "blue": {
+          "teamCode": "KOG",
+          "bans": [
+            "Tamyn",
+            "Dolia",
+            "Marja",
+            "Zanis"
+          ],
+          "picks": [
+            "Airi",
+            "Billow",
+            "Iggy",
+            "Valhein",
+            "Cresht"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Eland'orr",
+            "Y'bneth",
+            "Wiro"
+          ],
+          "picks": [
+            "Yena",
+            "Aoi",
+            "Annette",
+            "Edras",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "BOX",
+        "duration": "16:15",
+        "mvpPlayer": "Mapu",
+        "blue": {
+          "teamCode": "BOX",
+          "bans": [
+            "Eland'orr",
+            "Dolia",
+            "Marja",
+            "Annette"
+          ],
+          "picks": [
+            "Florentino",
+            "Billow",
+            "Iggy",
+            "Valhein",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "KOG",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Alice",
+            "Zanis"
+          ],
+          "picks": [
+            "Qi",
+            "Edras",
+            "Yue",
+            "Flowborn",
+            "Y'bneth"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round4-m5",
+    "round": "Round 4",
+    "date": "Dec 12, 2026",
+    "format": "Bo5",
+    "vod": "",
+    "teamA": {
+      "code": "FS",
+      "name": "FULL SENSE",
+      "region": "RPL",
+      "score": 3
+    },
+    "teamB": {
+      "code": "BMG",
+      "name": "BanMei Gaming",
+      "region": "GCS",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "FS",
+        "duration": "15:09",
+        "mvpPlayer": "Agetsive",
+        "blue": {
+          "teamCode": "FS",
+          "bans": [
+            "Y'bneth",
+            "Alice",
+            "Edras",
+            "TeeMee"
+          ],
+          "picks": [
+            "Airi",
+            "Billow",
+            "Evita",
+            "Flowborn",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "BMG",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Marja",
+            "Mina"
+          ],
+          "picks": [
+            "Richter",
+            "Zanis",
+            "Yue",
+            "Eland'orr",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FS",
+        "duration": "13:34",
+        "mvpPlayer": "AshEarth",
+        "blue": {
+          "teamCode": "FS",
+          "bans": [
+            "Billow",
+            "Baldum",
+            "Marja",
+            "Airi"
+          ],
+          "picks": [
+            "Qi",
+            "Zanis",
+            "Lorion",
+            "Eland'orr",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "BMG",
+          "bans": [
+            "Tamyn",
+            "Edras",
+            "Zephys",
+            "Richter"
+          ],
+          "picks": [
+            "Veres",
+            "Fennik",
+            "Zata",
+            "Stuart",
+            "Enzo"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "FS",
+        "duration": "12:31",
+        "mvpPlayer": "Agetsive",
+        "blue": {
+          "teamCode": "BMG",
+          "bans": [
+            "Dolia",
+            "Baldum",
+            "Florentino",
+            "Tachi"
+          ],
+          "picks": [
+            "Biron",
+            "Zephys",
+            "Lorion",
+            "Valhein",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "FS",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Billow",
+            "Airi"
+          ],
+          "picks": [
+            "Maloch",
+            "Fennik",
+            "Ignis",
+            "Edras",
+            "TeeMee"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round4-m6",
+    "round": "Round 4",
+    "date": "Dec 12, 2026",
+    "format": "Bo5",
+    "vod": "",
+    "teamA": {
+      "code": "TEN",
+      "name": "Tenacity",
+      "region": "RPL",
+      "score": 3
+    },
+    "teamB": {
+      "code": "DCG",
+      "name": "Deep Cross Gaming",
+      "region": "GCS",
+      "score": 0
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "TEN",
+        "duration": "10:14",
+        "mvpPlayer": "Fakeplayz",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Y'bneth",
+            "Alice",
+            "Astrid",
+            "Marja"
+          ],
+          "picks": [
+            "Richter",
+            "Nakroth",
+            "Evita",
+            "Capheny",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "DCG",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Valhein",
+            "Edras"
+          ],
+          "picks": [
+            "Mina",
+            "Billow",
+            "Maloch",
+            "Eland'orr",
+            "Dolia"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "TEN",
+        "duration": "16:02",
+        "mvpPlayer": "Difoxn",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Y'bneth",
+            "Evita",
+            "Marja",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Airi",
+            "Aoi",
+            "Alice",
+            "Valhein",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "DCG",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Amily",
+            "Billow"
+          ],
+          "picks": [
+            "Yena",
+            "Tachi",
+            "Lorion",
+            "Violet",
+            "Thane"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "TEN",
+        "duration": "12:18",
+        "mvpPlayer": "Fakeplayz",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Evita",
+            "Valhein",
+            "Baldum",
+            "Florentino"
+          ],
+          "picks": [
+            "Mina",
+            "Zephys",
+            "Iggy",
+            "Eland'orr",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "DCG",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Edras",
+            "Amily"
+          ],
+          "picks": [
+            "Marja",
+            "Sinestrea",
+            "Annette",
+            "Capheny",
+            "Veres"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round5-m1",
+    "round": "Round 5",
+    "date": "Dec 13, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=wGu8yB9vjsA",
+    "teamA": {
+      "code": "BOX",
+      "name": "Box Gaming",
+      "region": "AOG",
+      "score": 1
+    },
+    "teamB": {
+      "code": "FS",
+      "name": "FULL SENSE",
+      "region": "RPL",
+      "score": 3
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "BOX",
+        "duration": "10:18",
+        "mvpPlayer": "Mapu",
+        "blue": {
+          "teamCode": "BOX",
+          "bans": [
+            "Eland'orr",
+            "Dolia",
+            "Valhein",
+            "Airi"
+          ],
+          "picks": [
+            "Florentino",
+            "Keera",
+            "Rouie",
+            "Flowborn Mm",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "FS",
+          "bans": [
+            "Tamyn",
+            "Edras",
+            "Baldum",
+            "Marja"
+          ],
+          "picks": [
+            "Richter",
+            "Zanis",
+            "Lorion",
+            "Capheny",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FS",
+        "duration": "16:18",
+        "mvpPlayer": "Agetsive",
+        "blue": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Dolia",
+            "Marja",
+            "Maloch"
+          ],
+          "picks": [
+            "Airi",
+            "Nakroth",
+            "Evita",
+            "Valhein",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "FS",
+          "bans": [
+            "Tamyn",
+            "Lorion",
+            "Billow",
+            "Zanis"
+          ],
+          "picks": [
+            "Omen",
+            "Eland'orr",
+            "Alice",
+            "Edras",
+            "Cresht"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "FS",
+        "duration": "16:53",
+        "mvpPlayer": "Overone",
+        "blue": {
+          "teamCode": "FS",
+          "bans": [
+            "Lorion",
+            "Alice",
+            "Zanis",
+            "Edras"
+          ],
+          "picks": [
+            "Qi",
+            "Nakroth",
+            "Evita",
+            "Stuart",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Valhein",
+            "Flowborn Mm"
+          ],
+          "picks": [
+            "Maloch",
+            "Billow",
+            "Yue",
+            "Violet",
+            "Y'bneth"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "FS",
+        "duration": "10:02",
+        "mvpPlayer": "Agetsive",
+        "blue": {
+          "teamCode": "FS",
+          "bans": [
+            "Edras",
+            "Alice",
+            "Zanis",
+            "Marja"
+          ],
+          "picks": [
+            "Mina",
+            "Tamyn",
+            "Liliana",
+            "Valhein",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "BOX",
+          "bans": [
+            "Rouie",
+            "Dolia",
+            "Yue",
+            "Billow"
+          ],
+          "picks": [
+            "Yena",
+            "Sinestrea",
+            "Annette",
+            "Fennik",
+            "Baldum"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round5-m2",
+    "round": "Round 5",
+    "date": "Dec 13, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=BJhJt94YqAo",
+    "teamA": {
+      "code": "TEN",
+      "name": "Tenacity",
+      "region": "RPL",
+      "score": 3
+    },
+    "teamB": {
+      "code": "EA",
+      "name": "eArena",
+      "region": "RPL",
+      "score": 1
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "TEN",
+        "duration": "19:19",
+        "mvpPlayer": "Erez",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Y'bneth",
+            "Dolia",
+            "Valhein",
+            "Marja"
+          ],
+          "picks": [
+            "Richter",
+            "Billow",
+            "Evita",
+            "Eland'orr",
+            "TeeMee"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Zephys",
+            "Nakroth"
+          ],
+          "picks": [
+            "Biron",
+            "Sinestrea",
+            "Iggy",
+            "Ryoma",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "TEN",
+        "duration": "16:51",
+        "mvpPlayer": "SRY",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Y'bneth",
+            "Evita",
+            "Maloch",
+            "Marja"
+          ],
+          "picks": [
+            "Airi",
+            "Aoi",
+            "Alice",
+            "Valhein",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Sinestrea",
+            "Zanis"
+          ],
+          "picks": [
+            "Yena",
+            "Astrid",
+            "Lorion",
+            "Flowborn Mm",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "EA",
+        "duration": "15:09",
+        "mvpPlayer": "NBank",
+        "blue": {
+          "teamCode": "EA",
+          "bans": [
+            "Dolia",
+            "Baldum",
+            "Ryoma",
+            "Flowborn Mm"
+          ],
+          "picks": [
+            "Marja",
+            "Zanis",
+            "Alice",
+            "Hayate",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "TEN",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Eland'orr",
+            "Billow"
+          ],
+          "picks": [
+            "Taara",
+            "Nakroth",
+            "Liliana",
+            "Violet",
+            "Maloch"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "TEN",
+        "duration": "19:24",
+        "mvpPlayer": "Fakeplayz",
+        "blue": {
+          "teamCode": "TEN",
+          "bans": [
+            "Eland'orr",
+            "Baldum",
+            "Maloch",
+            "Tachi"
+          ],
+          "picks": [
+            "Marja",
+            "Zuka",
+            "Annette",
+            "Stuart",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "EA",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Hayate",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Qi",
+            "Fennik",
+            "Zata",
+            "Bolt Baron",
+            "Dolia"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "aic2026-round5-m3",
+    "round": "Round 5",
+    "date": "Dec 13, 2026",
+    "format": "Bo5",
+    "vod": "https://www.youtube.com/watch?v=BSyGTU_jnT0",
+    "teamA": {
+      "code": "FW",
+      "name": "WANIN Flash Wolves",
+      "region": "GCS",
+      "score": 2
+    },
+    "teamB": {
+      "code": "ONE",
+      "name": "ONE Team",
+      "region": "GCS",
+      "score": 3
+    },
+    "games": [
+      {
+        "gameNumber": 1,
+        "winnerCode": "FW",
+        "duration": "28:10",
+        "mvpPlayer": "YuXiang",
+        "blue": {
+          "teamCode": "ONE",
+          "bans": [
+            "Sinestrea",
+            "Violet",
+            "Zanis",
+            "Florentino"
+          ],
+          "picks": [
+            "Yena",
+            "Nakroth",
+            "Ignis",
+            "Eland'orr",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "FW",
+          "bans": [
+            "Rouie",
+            "Tamyn",
+            "Marja",
+            "Airi"
+          ],
+          "picks": [
+            "Skud",
+            "Billow",
+            "Alice",
+            "Flowborn Mm",
+            "TeeMee"
+          ]
+        }
+      },
+      {
+        "gameNumber": 2,
+        "winnerCode": "FW",
+        "duration": "16:08",
+        "mvpPlayer": "Zhenzhe",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "TeeMee",
+            "Alice",
+            "Florentino",
+            "Airi"
+          ],
+          "picks": [
+            "Qi",
+            "Fennik",
+            "Evita",
+            "Valhein",
+            "Thane"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Zephys",
+            "Nakroth"
+          ],
+          "picks": [
+            "Biron",
+            "Sinestrea",
+            "Iggy",
+            "Maloch",
+            "Wiro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 3,
+        "winnerCode": "ONE",
+        "duration": "18:12",
+        "mvpPlayer": "Fong",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Evita",
+            "Alice",
+            "Zanis",
+            "Florentino"
+          ],
+          "picks": [
+            "Richter",
+            "Nakroth",
+            "Liliana",
+            "Edras",
+            "Y'bneth"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Marja",
+            "Sinestrea"
+          ],
+          "picks": [
+            "Airi",
+            "Zephys",
+            "Annette",
+            "Violet",
+            "Baldum"
+          ]
+        }
+      },
+      {
+        "gameNumber": 4,
+        "winnerCode": "ONE",
+        "duration": "23:45",
+        "mvpPlayer": "Fong",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "TeeMee",
+            "Thane",
+            "Evita",
+            "Alice"
+          ],
+          "picks": [
+            "Marja",
+            "Zanis",
+            "Iggy",
+            "Eland'orr",
+            "Wiro"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Ignis",
+            "Lorion"
+          ],
+          "picks": [
+            "Ryoma",
+            "Keera",
+            "Liliana",
+            "Valhein",
+            "Toro"
+          ]
+        }
+      },
+      {
+        "gameNumber": 5,
+        "winnerCode": "ONE",
+        "duration": "12:55",
+        "mvpPlayer": "Fong",
+        "blue": {
+          "teamCode": "FW",
+          "bans": [
+            "Alice",
+            "Evita",
+            "Marja",
+            "Zanis"
+          ],
+          "picks": [
+            "Mina",
+            "Sinestrea",
+            "Lorion",
+            "Violet",
+            "Toro"
+          ]
+        },
+        "red": {
+          "teamCode": "ONE",
+          "bans": [
+            "Tamyn",
+            "Rouie",
+            "Maloch",
+            "Florentino"
+          ],
+          "picks": [
+            "Skud",
+            "Astrid",
+            "Mganga",
+            "Stuart",
+            "Thane"
+          ]
+        }
+      }
+    ]
+  }
+]
