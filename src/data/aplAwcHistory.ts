@@ -164,7 +164,7 @@ export const AWC_HISTORY_CHAPTERS: MajorHistoryChapter[] = [
     region: 'RPL',
     score: '3 – 2',
     fmvp: 'MeMarkz',
-    image: `${import.meta.env.BASE_URL}awc-history/tog-2017.svg`,
+    image: `${import.meta.env.BASE_URL}awc-history/tog-2017.jpg`,
     casterQuote:
       '“Giải đấu quốc tế đầu tiên trong lịch sử Liên Quân Mobile đã khép lại bằng ván 5 nghẹt thở tại Hà Nội! MeMarkz, Cherie và 007x tỏa sáng đúng lúc — Monori Bacon xuất sắc đánh bại ahq White 3–2 để lên ngôi vô địch Garena Throne of Glory 2017!”',
     story: [
