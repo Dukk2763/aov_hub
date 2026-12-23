@@ -1,24 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  ArrowRight,
-  Ban,
-  CheckCircle2,
-  Clock,
-  Crown,
-  Info,
-  Lock,
-  Radio,
-  Unlock,
-  Users,
-  X,
-} from 'lucide-react';
+import { ArrowRight, CheckCircle2, Info, Radio, Users, X } from 'lucide-react';
 import type { BracketMatchNode, TournamentBracket } from '../data/brackets';
-import { ROLE_LABELS } from '../data/matches';
 import { getTeamRosterForSeason } from '../utils/matchDraftGenerator';
 import { findRealBracketMatch } from '../utils/realMatches';
+import { BanPickArena } from './BanPickArena';
 import { TeamLogo } from './TeamLogo';
-import { HeroPortrait } from './HeroPortrait';
 
 interface BracketMatchModalProps {
   bracket: TournamentBracket;
@@ -237,155 +224,12 @@ export function BracketMatchModal({
               ))}
             </div>
 
-            <div className="bp-arena">
-              <div className="bp-topbar">
-                <div className="bp-team-header blue">
-                  <div className="bp-team-id">
-                    <TeamLogo code={activeGame.blue.teamCode} size={34} />
-                    <div>
-                      <div className="bp-side-label blue">ĐỘI XANH</div>
-                      <div className="bp-team-code font-display">
-                        {activeGame.blue.teamCode}
-                        {activeGame.winnerCode === activeGame.blue.teamCode && (
-                          <span className="bp-win-tag">WIN</span>
-                        )}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="bp-ban-strip">
-                    {activeGame.blue.bans.map((hero, bi) => (
-                      <div key={`mbb-${hero}-${bi}`} className="bp-ban-slot" title={`Cấm: ${hero}`}>
-                        <HeroPortrait name={hero} />
-                        <span className="bp-ban-overlay">
-                          <Ban size={14} />
-                        </span>
-                        <span className="bp-ban-name">{hero}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="bp-center-hud">
-                  <div className="bp-hud-game font-display">VÁN {activeGame.gameNumber}</div>
-                  {activeGame.mvpPlayer && (
-                    <div
-                      style={{
-                        fontSize: '0.72rem',
-                        color: 'var(--gold-bright)',
-                        fontWeight: 700,
-                        margin: '3px 0',
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        gap: '4px',
-                      }}
-                    >
-                      <Crown size={12} /> {activeGame.mvpPlayer}
-                    </div>
-                  )}
-                  <div className="bp-hud-time">
-                    <Clock size={12} /> {activeGame.duration || '—'}
-                  </div>
-                </div>
-
-                <div className="bp-team-header red">
-                  <div className="bp-team-id right">
-                    <div style={{ textAlign: 'right' }}>
-                      <div className="bp-side-label red">ĐỘI ĐỎ</div>
-                      <div className="bp-team-code font-display">
-                        {activeGame.winnerCode === activeGame.red.teamCode && (
-                          <span className="bp-win-tag">WIN</span>
-                        )}
-                        {activeGame.red.teamCode}
-                      </div>
-                    </div>
-                    <TeamLogo code={activeGame.red.teamCode} size={34} />
-                  </div>
-                  <div className="bp-ban-strip right">
-                    {activeGame.red.bans.map((hero, bi) => (
-                      <div key={`mrb-${hero}-${bi}`} className="bp-ban-slot" title={`Cấm: ${hero}`}>
-                        <HeroPortrait name={hero} />
-                        <span className="bp-ban-overlay">
-                          <Ban size={14} />
-                        </span>
-                        <span className="bp-ban-name">{hero}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div className="bp-stage">
-                <div className="bp-picks-row blue">
-                  {activeGame.blue.picks.map((hero, idx) => (
-                    <div key={`mbp-${hero}-${idx}`} className="bp-hero-card blue">
-                      <HeroPortrait name={hero} />
-                      <div className="bp-hero-scrim" />
-                      <span className="bp-hero-role">{ROLE_LABELS[idx]}</span>
-                      <div className="bp-hero-footer">
-                        <div className="bp-hero-name font-display">{hero}</div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="bp-vs-divider">
-                  <span className="font-display">VS</span>
-                </div>
-
-                <div className="bp-picks-row red">
-                  {activeGame.red.picks.map((hero, idx) => (
-                    <div key={`mrp-${hero}-${idx}`} className="bp-hero-card red">
-                      <HeroPortrait name={hero} />
-                      <div className="bp-hero-scrim" />
-                      <span className="bp-hero-role">{ROLE_LABELS[idx]}</span>
-                      <div className="bp-hero-footer">
-                        <div className="bp-hero-name font-display">{hero}</div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="bp-gbp-strip">
-                {activeGame.isFullUnlock ? (
-                  <div className="bp-unlock-banner">
-                    <Unlock size={14} />
-                    <strong>VÁN 7 ĐỊNH MỆNH — MỞ KHÓA TOÀN BỘ TƯỚNG!</strong>
-                  </div>
-                ) : gameIdx === 0 ? (
-                  <div className="bp-locked-empty">
-                    <Lock size={13} /> Ván 1 mở màn — chưa có tướng bị khóa theo Global Ban-Pick.
-                  </div>
-                ) : (
-                  <div className="bp-locked-cols">
-                    <div className="bp-locked-group">
-                      <span className="bp-locked-title blue">
-                        <Lock size={12} /> {activeGame.blue.teamCode} đã khóa ({lockedPools.blue.length})
-                      </span>
-                      <div className="bp-locked-avatars">
-                        {lockedPools.blue.map((h, i) => (
-                          <span key={`mbl-${h}-${i}`} className="bp-locked-chip">
-                            {h}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                    <div className="bp-locked-group right">
-                      <span className="bp-locked-title red">
-                        <Lock size={12} /> {activeGame.red.teamCode} đã khóa ({lockedPools.red.length})
-                      </span>
-                      <div className="bp-locked-avatars right">
-                        {lockedPools.red.map((h, i) => (
-                          <span key={`mrl-${h}-${i}`} className="bp-locked-chip">
-                            {h}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                )}
-              </div>
-            </div>
+            <BanPickArena
+              game={activeGame}
+              gameIndex={gameIdx}
+              lockedPools={lockedPools}
+              keyPrefix="bm"
+            />
 
             <div className="mc-footnote" style={{ marginTop: '12px' }}>
               <CheckCircle2 size={15} color="#34d399" style={{ flexShrink: 0, marginTop: '2px' }} />

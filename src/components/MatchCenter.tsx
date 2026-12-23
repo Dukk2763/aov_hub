@@ -1,19 +1,8 @@
 import { useMemo, useState } from 'react';
-import {
-  Ban,
-  Calendar,
-  CheckCircle2,
-  Clock,
-  Crown,
-  ExternalLink,
-  Lock,
-  Swords,
-  Unlock,
-} from 'lucide-react';
-import { ROLE_LABELS } from '../data/matches';
+import { Calendar, CheckCircle2, ExternalLink, Swords } from 'lucide-react';
 import { ALL_VERIFIED_MATCHES, type RealTournamentKey } from '../utils/realMatches';
+import { BanPickArena } from './BanPickArena';
 import { TeamLogo } from './TeamLogo';
-import { HeroPortrait } from './HeroPortrait';
 
 type FilterKey = 'ALL' | RealTournamentKey;
 
@@ -258,157 +247,12 @@ export function MatchCenter() {
             </div>
 
             {activeGame && (
-              <div className="bp-arena">
-                <div className="bp-topbar">
-                  <div className="bp-team-header blue">
-                    <div className="bp-team-id">
-                      <TeamLogo code={activeGame.blue.teamCode} size={36} />
-                      <div>
-                        <div className="bp-side-label blue">ĐỘI XANH</div>
-                        <div className="bp-team-code font-display">
-                          {activeGame.blue.teamCode}
-                          {activeGame.winnerCode === activeGame.blue.teamCode && (
-                            <span className="bp-win-tag">WIN</span>
-                          )}
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="bp-ban-strip" aria-label="Tướng cấm đội xanh">
-                      {activeGame.blue.bans.map((hero, bi) => (
-                        <div key={`bb-${hero}-${bi}`} className="bp-ban-slot" title={`Cấm: ${hero}`}>
-                          <HeroPortrait name={hero} />
-                          <span className="bp-ban-overlay">
-                            <Ban size={15} />
-                          </span>
-                          <span className="bp-ban-name">{hero}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="bp-center-hud">
-                    <div className="bp-hud-game font-display">VÁN {activeGame.gameNumber}</div>
-                    {activeGame.mvpPlayer && (
-                      <div
-                        style={{
-                          fontSize: '0.72rem',
-                          color: 'var(--gold-bright)',
-                          fontWeight: 700,
-                          margin: '3px 0',
-                          display: 'inline-flex',
-                          alignItems: 'center',
-                          gap: '4px',
-                        }}
-                      >
-                        <Crown size={12} /> {activeGame.mvpPlayer}
-                      </div>
-                    )}
-                    <div className="bp-hud-time">
-                      <Clock size={12} /> {activeGame.duration || '—'}
-                    </div>
-                  </div>
-
-                  <div className="bp-team-header red">
-                    <div className="bp-team-id right">
-                      <div style={{ textAlign: 'right' }}>
-                        <div className="bp-side-label red">ĐỘI ĐỎ</div>
-                        <div className="bp-team-code font-display">
-                          {activeGame.winnerCode === activeGame.red.teamCode && (
-                            <span className="bp-win-tag">WIN</span>
-                          )}
-                          {activeGame.red.teamCode}
-                        </div>
-                      </div>
-                      <TeamLogo code={activeGame.red.teamCode} size={36} />
-                    </div>
-
-                    <div className="bp-ban-strip right" aria-label="Tướng cấm đội đỏ">
-                      {activeGame.red.bans.map((hero, bi) => (
-                        <div key={`rb-${hero}-${bi}`} className="bp-ban-slot" title={`Cấm: ${hero}`}>
-                          <HeroPortrait name={hero} />
-                          <span className="bp-ban-overlay">
-                            <Ban size={15} />
-                          </span>
-                          <span className="bp-ban-name">{hero}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bp-stage">
-                  <div className="bp-picks-row blue">
-                    {activeGame.blue.picks.map((hero, idx) => (
-                      <div key={`bp-${hero}-${idx}`} className="bp-hero-card blue">
-                        <HeroPortrait name={hero} />
-                        <div className="bp-hero-scrim" />
-                        <span className="bp-hero-role">{ROLE_LABELS[idx]}</span>
-                        <div className="bp-hero-footer">
-                          <div className="bp-hero-name font-display">{hero}</div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="bp-vs-divider">
-                    <span className="font-display">VS</span>
-                  </div>
-
-                  <div className="bp-picks-row red">
-                    {activeGame.red.picks.map((hero, idx) => (
-                      <div key={`rp-${hero}-${idx}`} className="bp-hero-card red">
-                        <HeroPortrait name={hero} />
-                        <div className="bp-hero-scrim" />
-                        <span className="bp-hero-role">{ROLE_LABELS[idx]}</span>
-                        <div className="bp-hero-footer">
-                          <div className="bp-hero-name font-display">{hero}</div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="bp-gbp-strip">
-                  {activeGame.isFullUnlock ? (
-                    <div className="bp-unlock-banner">
-                      <Unlock size={14} />
-                      <strong>VÁN 7 ĐỊNH MỆNH — MỞ KHÓA TOÀN BỘ TƯỚNG!</strong>
-                    </div>
-                  ) : selectedGameIndex === 0 ? (
-                    <div className="bp-locked-empty">
-                      <Unlock size={13} /> Ván 1 mở màn — chưa có tướng bị khóa theo Global Ban-Pick.
-                    </div>
-                  ) : (
-                    <div className="bp-locked-cols">
-                      <div className="bp-locked-group">
-                        <span className="bp-locked-title blue">
-                          <Lock size={12} /> {activeGame.blue.teamCode} đã khóa ({lockedPools.blue.length})
-                        </span>
-                        <div className="bp-locked-avatars">
-                          {lockedPools.blue.map((h, i) => (
-                            <span key={`bl-${h}-${i}`} className="bp-locked-chip">
-                              {h}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                      <div className="bp-locked-group right">
-                        <span className="bp-locked-title red">
-                          <Lock size={12} /> {activeGame.red.teamCode} đã khóa ({lockedPools.red.length})
-                        </span>
-                        <div className="bp-locked-avatars right">
-                          {lockedPools.red.map((h, i) => (
-                            <span key={`rl-${h}-${i}`} className="bp-locked-chip">
-                              {h}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </div>
+              <BanPickArena
+                game={activeGame}
+                gameIndex={selectedGameIndex}
+                lockedPools={lockedPools}
+                keyPrefix="mc"
+              />
             )}
 
             <div className="mc-footnote" style={{ marginTop: '14px' }}>
