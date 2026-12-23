@@ -5,6 +5,7 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { MatchCenter } from './components/MatchCenter';
 import { AicHistoryGallery } from './components/AicHistoryGallery';
+import { MajorHistoryGallery } from './components/MajorHistoryGallery';
 import { BracketExplorer } from './components/BracketExplorer';
 import { EcosystemMap } from './components/EcosystemMap';
 import { TournamentExplorer } from './components/TournamentExplorer';
@@ -13,6 +14,12 @@ import { TeamsSection } from './components/TeamsSection';
 import { HeroMetaPage } from './components/HeroMetaPage';
 import { RoadmapAndRules } from './components/RoadmapAndRules';
 import { TournamentModal } from './components/TournamentModal';
+import {
+  APL_HISTORY_CHAPTERS,
+  APL_HISTORY_META,
+  AWC_HISTORY_CHAPTERS,
+  AWC_HISTORY_META,
+} from './data/aplAwcHistory';
 import type { Tournament } from './data/tournaments';
 
 function ScrollToTop() {
@@ -36,7 +43,21 @@ const HOME_PORTALS = [
     icon: Flame,
     kicker: '/aic-history',
     title: '9 Nhà Vô Địch Lịch Sử AIC',
-    desc: 'Bộ sưu tập 11 bức tranh kỷ niệm Cao Thủ Liên Quân (2017–2025) kèm trích dẫn bình luận kinh điển.',
+    desc: 'Bộ sưu tập tranh kỷ niệm AIC (2017–2025) kèm trích dẫn bình luận kinh điển từng trận Chung Kết.',
+  },
+  {
+    to: '/apl-history',
+    icon: Flame,
+    kicker: '/apl-history',
+    title: '6 Nhà Vô Địch Lịch Sử APL',
+    desc: 'Bộ tranh kỷ niệm & lịch sử 6 mùa APL (2020–2026): FW, BAC, SGP, BMG, FW và DCG cùng danh sách FMVP.',
+  },
+  {
+    to: '/awc-history',
+    icon: Flame,
+    kicker: '/awc-history',
+    title: '3 Nhà Vô Địch Lịch Sử AWC',
+    desc: 'Di sản Cúp Thế Giới AWC (2018–2021): Đêm Hollywood (Hàn Quốc), đêm Đà Nẵng (Team Flash) và dtac Talon.',
   },
   {
     to: '/bracket',
@@ -130,6 +151,14 @@ export function App() {
           <Route path="/" element={<HomePage onSelectTournament={setSelectedTournament} />} />
           <Route path="/ban-pick" element={<MatchCenter />} />
           <Route path="/aic-history" element={<AicHistoryGallery />} />
+          <Route
+            path="/apl-history"
+            element={<MajorHistoryGallery meta={APL_HISTORY_META} chapters={APL_HISTORY_CHAPTERS} />}
+          />
+          <Route
+            path="/awc-history"
+            element={<MajorHistoryGallery meta={AWC_HISTORY_META} chapters={AWC_HISTORY_CHAPTERS} />}
+          />
           <Route path="/bracket" element={<BracketExplorer />} />
           <Route
             path="/giai-dau"
@@ -155,7 +184,9 @@ export function App() {
           </div>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
             <Link to="/ban-pick">Ban/Pick</Link>
-            <Link to="/aic-history">9 Nhà Vô Địch AIC</Link>
+            <Link to="/aic-history">Lịch sử AIC</Link>
+            <Link to="/apl-history">Lịch sử APL</Link>
+            <Link to="/awc-history">Lịch sử AWC</Link>
             <Link to="/bracket">Bracket &amp; Swiss</Link>
             <Link to="/doi-tuyen">Đội tuyển</Link>
           </div>

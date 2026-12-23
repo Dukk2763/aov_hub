@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Award, Flame, Globe2 } from 'lucide-react';
 import { TOURNAMENTS, type Tournament } from '../data/tournaments';
+import { LeagueLogo } from './LeagueLogo';
 
 interface HeroProps {
   onSelectTournament: (t: Tournament) => void;
@@ -60,43 +61,12 @@ export function Hero({ onSelectTournament }: HeroProps) {
           <div className="hero-stage-glow" aria-hidden="true" />
 
           <div className="crest-wrap">
-            <svg
-              width="132"
-              height="132"
-              viewBox="0 0 140 140"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-label="Biểu trưng giải đấu Liên Quân Mobile"
-            >
-              <defs>
-                <linearGradient id="goldShield" x1="20" y1="15" x2="120" y2="125" gradientUnits="userSpaceOnUse">
-                  <stop stopColor="#F8DA8C" />
-                  <stop offset="0.5" stopColor="#D9A441" />
-                  <stop offset="1" stopColor="#9A6B16" />
-                </linearGradient>
-                <linearGradient id="innerDark" x1="70" y1="22" x2="70" y2="120" gradientUnits="userSpaceOnUse">
-                  <stop stopColor="#1B2336" />
-                  <stop offset="1" stopColor="#0C101A" />
-                </linearGradient>
-              </defs>
-              <circle cx="70" cy="70" r="64" stroke="rgba(217,164,65,0.28)" strokeWidth="1.5" strokeDasharray="5 5" />
-              <path
-                d="M70 14L114 32V68C114 96 95 115 70 126C45 115 26 96 26 68V32L70 14Z"
-                fill="url(#innerDark)"
-                stroke="url(#goldShield)"
-                strokeWidth="3"
+            <div className="aov-hero-crest">
+              <img
+                src={`${import.meta.env.BASE_URL}leagues/aov.jpg`}
+                alt="Arena of Valor — Liên Quân Mobile"
               />
-              <path
-                d="M70 30L98 42V66C98 85 86 99 70 108C54 99 42 85 42 66V42L70 30Z"
-                fill="rgba(217,164,65,0.08)"
-                stroke="rgba(248,218,140,0.45)"
-                strokeWidth="1.2"
-              />
-              <path
-                d="M70 43L76 62H92L79 73L84 91L70 80L56 91L61 73L48 62H64L70 43Z"
-                fill="url(#goldShield)"
-              />
-            </svg>
+            </div>
           </div>
 
           <div
@@ -105,6 +75,7 @@ export function Hero({ onSelectTournament }: HeroProps) {
               alignItems: 'center',
               justifyContent: 'space-between',
               marginBottom: '12px',
+              gap: '8px',
             }}
           >
             <span
@@ -133,9 +104,12 @@ export function Hero({ onSelectTournament }: HeroProps) {
                 className="stage-pill"
                 onClick={() => onSelectTournament(t)}
               >
-                <div>
-                  <div className="stage-pill-code">{t.code}</div>
-                  <div className="stage-pill-sub">{t.region}</div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 }}>
+                  <LeagueLogo code={t.code} size={34} />
+                  <div style={{ minWidth: 0 }}>
+                    <div className="stage-pill-code">{t.code}</div>
+                    <div className="stage-pill-sub">{t.region}</div>
+                  </div>
                 </div>
                 <span className="stage-dot" style={{ backgroundColor: t.accent }} />
               </button>

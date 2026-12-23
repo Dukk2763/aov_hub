@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Award, Medal, Trophy } from 'lucide-react';
 import { HALL_OF_FAME } from '../data/tournaments';
+import { LeagueLogo } from './LeagueLogo';
 import { TeamLogo } from './TeamLogo';
 
 type TournamentFilter = 'ALL' | 'AIC' | 'APL' | 'AWC' | 'TOG';
@@ -147,7 +148,10 @@ export function HallOfFame() {
                     {entry.year}
                   </td>
                   <td>
-                    <span className={`hof-badge ${entry.tournament}`}>{entry.tournament}</span>
+                    <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                      <LeagueLogo code={entry.tournament} size={26} />
+                      <span className={`hof-badge ${entry.tournament}`}>{entry.tournament}</span>
+                    </div>
                   </td>
                   <td>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>

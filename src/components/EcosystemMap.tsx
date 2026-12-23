@@ -1,5 +1,6 @@
 import { ArrowUp, Crown, Globe2 } from 'lucide-react';
 import { TOURNAMENTS, type Tournament } from '../data/tournaments';
+import { LeagueLogo } from './LeagueLogo';
 
 interface EcosystemMapProps {
   onSelectTournament: (t: Tournament) => void;
@@ -41,9 +42,12 @@ export function EcosystemMap({ onSelectTournament }: EcosystemMapProps) {
                   onClick={() => onSelectTournament(t)}
                 >
                   <div className="eco-node-head">
-                    <span className="eco-code" style={{ color: t.accent }}>
-                      {t.code}
-                    </span>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                      <LeagueLogo code={t.code} size={38} />
+                      <span className="eco-code" style={{ color: t.accent }}>
+                        {t.code}
+                      </span>
+                    </div>
                     <span className="eco-tag">{t.seasonTiming}</span>
                   </div>
                   <div className="eco-name">{t.vietnameseName}</div>
@@ -71,9 +75,12 @@ export function EcosystemMap({ onSelectTournament }: EcosystemMapProps) {
                   onClick={() => onSelectTournament(t)}
                 >
                   <div className="eco-node-head">
-                    <span className="eco-code" style={{ color: t.accent }}>
-                      {t.code}
-                    </span>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                      <LeagueLogo code={t.code} size={36} />
+                      <span className="eco-code" style={{ color: t.accent }}>
+                        {t.code}
+                      </span>
+                    </div>
                     <span className="eco-tag">{t.region}</span>
                   </div>
                   <div className="eco-name">{t.name}</div>

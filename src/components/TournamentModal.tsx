@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Calendar, Coins, Layers, MapPin, Trophy, X } from 'lucide-react';
 import type { Tournament } from '../data/tournaments';
+import { LeagueLogo } from './LeagueLogo';
 
 interface TournamentModalProps {
   tournament: Tournament | null;
@@ -32,7 +33,8 @@ export function TournamentModal({ tournament, onClose }: TournamentModalProps) {
           <X size={18} />
         </button>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '8px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '10px', flexWrap: 'wrap' }}>
+          <LeagueLogo code={tournament.code} size={46} />
           <span
             className="font-display"
             style={{

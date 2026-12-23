@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Calendar, ChevronRight, Coins, Layers, MapPin } from 'lucide-react';
 import { TOURNAMENTS, type Tournament, type TournamentTier } from '../data/tournaments';
+import { LeagueLogo } from './LeagueLogo';
 
 interface TournamentExplorerProps {
   onSelectTournament: (t: Tournament) => void;
@@ -62,9 +63,12 @@ export function TournamentExplorer({ onSelectTournament }: TournamentExplorerPro
               style={{ '--card-accent': t.accent } as React.CSSProperties}
             >
               <div className="t-card-top">
-                <span className="t-code-badge" style={{ color: t.accent }}>
-                  {t.code}
-                </span>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                  <LeagueLogo code={t.code} size={42} />
+                  <span className="t-code-badge" style={{ color: t.accent }}>
+                    {t.code}
+                  </span>
+                </div>
                 <span className="t-tier-pill">
                   {t.tier === 'international'
                     ? 'Quốc tế'

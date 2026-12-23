@@ -18,6 +18,7 @@ import {
 } from '../data/brackets';
 import { STAGE_ONE_BY_BRACKET } from '../data/stageOne';
 import { BracketMatchModal } from './BracketMatchModal';
+import { LeagueLogo } from './LeagueLogo';
 import { TeamLogo } from './TeamLogo';
 
 const LEAGUES: { key: BracketLeague; label: string; sub: string }[] = [
@@ -185,8 +186,13 @@ export function BracketExplorer() {
               className={`bk-league-tab ${league === lg.key ? 'active' : ''}`}
               onClick={() => handleSwitchLeague(lg.key)}
             >
-              <span className="font-display bk-league-code">{lg.label}</span>
-              <span className="bk-league-sub">{lg.sub}</span>
+              <div className="bk-league-tab-inner">
+                <LeagueLogo code={lg.key} size={28} />
+                <div>
+                  <span className="font-display bk-league-code">{lg.label}</span>
+                  <span className="bk-league-sub">{lg.sub}</span>
+                </div>
+              </div>
             </button>
           ))}
         </div>

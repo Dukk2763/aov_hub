@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   ChevronLeft,
   ChevronRight,
@@ -10,6 +11,7 @@ import {
   X,
 } from 'lucide-react';
 import { AIC_HISTORY_CHAPTERS, AIC_HISTORY_META } from '../data/aicHistory';
+import { LeagueLogo } from './LeagueLogo';
 import { TeamLogo } from './TeamLogo';
 
 export function AicHistoryGallery() {
@@ -43,19 +45,36 @@ export function AicHistoryGallery() {
             <div className="section-kicker">
               <Flame size={15} /> {AIC_HISTORY_META.seriesTag}
             </div>
-            <h2 className="section-title">{AIC_HISTORY_META.headline} (2017 – 2025)</h2>
+            <h2 className="section-title" style={{ display: 'flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
+              <LeagueLogo code="AIC" size={42} />
+              <span>{AIC_HISTORY_META.headline} (2017 – 2025)</span>
+            </h2>
             <p className="section-subtitle">{AIC_HISTORY_META.intro}</p>
           </div>
 
-          <a
-            href={AIC_HISTORY_META.sourceUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="btn-secondary"
-            style={{ padding: '10px 16px', fontSize: '0.84rem' }}
-          >
-            Xem bài gốc Cao Thủ Liên Quân <ExternalLink size={14} />
-          </a>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', alignItems: 'flex-end' }}>
+            <div className="filter-bar" aria-label="Chuyển giữa các trang lịch sử giải quốc tế">
+              <Link to="/aic-history" className="filter-tab active">
+                AIC (9 mùa)
+              </Link>
+              <Link to="/apl-history" className="filter-tab">
+                APL (6 mùa)
+              </Link>
+              <Link to="/awc-history" className="filter-tab">
+                AWC (3 mùa)
+              </Link>
+            </div>
+
+            <a
+              href={AIC_HISTORY_META.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-secondary"
+              style={{ padding: '8px 14px', fontSize: '0.8rem' }}
+            >
+              Xem bài gốc Cao Thủ Liên Quân <ExternalLink size={14} />
+            </a>
+          </div>
         </div>
 
         {/* Cover & Infographic Overview Pair */}
